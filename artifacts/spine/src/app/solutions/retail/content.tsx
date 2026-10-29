@@ -14,26 +14,26 @@ export function RetailContent() {
       beforeAfter={[
         {
           before: "Your best-selling SKU runs out on a Friday afternoon. You find out Monday when the support tickets pile up.",
-          after: "Sales velocity signals trigger reorder alerts 5 days before stock-out. You approve the replenishment order with one click.",
+          after: "Review sales, inventory and delivery information together. A person decides whether to approve a replenishment order.",
         },
         {
-          before: "A customer who's spent $50K this year files a support ticket. They wait 3 hours in the standard queue like everyone else.",
-          after: "VIP automatically identified. Their ticket jumps the queue. The agent sees their full purchase history and lifetime value before answering.",
+          before: "A customer contacts support while their order history and earlier messages sit in different tools.",
+          after: "Review the support case alongside the customer and order history you are allowed to see.",
         },
         {
-          before: "Returns for a specific hoodie jump 40% over two weeks. Nobody notices the pattern until the quarterly review.",
-          after: "AI detects the return spike on day 3, correlates it with a specific production batch, and flags the supplier — all before reviews tank.",
+          before: "Several returns refer to the same product, but the pattern is hard to see across separate records.",
+          after: "Compare return details with product and supplier information when those sources are available.",
         },
         {
-          before: "Customer calls about a missing item. Agent checks Shopify, then the warehouse system, then the returns portal. 12 minutes per ticket.",
-          after: "Agent opens the ticket and sees live stock, order tracking, and return history in one view. Reserves a replacement in 90 seconds.",
+          before: "A customer asks about a missing item and the agent checks several separate tools.",
+          after: "Bring the order, delivery status and earlier customer interactions into the support case for review.",
         },
       ]}
       signals={[
-        { label: "Inventory & sales data connected", detail: "Shopify, WooCommerce, warehouse feeds — live stock levels, velocity, return rates, and customer lifetime value flowing into one view." },
-        { label: "Return anomaly detected", detail: "Returns for Product X up 40% this week. AI traces it to batch #2847 from Supplier Y. Evidence attached." },
-        { label: "VIP customer flagged", detail: "Customer with $50K lifetime value just filed a support ticket. Auto-prioritized with full purchase history." },
-        { label: "Stock-out risk identified", detail: "SKU-1234 selling 3× faster than replenishment rate. At current velocity, you'll be out in 5 days." },
+        { label: "Inventory information", detail: "Review available inventory, orders and return details when those sources are connected." },
+        { label: "Return review", detail: "Compare related returns with product context and any available supplier information." },
+        { label: "Customer context", detail: "See the customer and order history you are allowed to use alongside the support case." },
+        { label: "Stock review", detail: "Consider inventory and open orders before a person decides what to do next." },
         { label: "Actions drafted, you approve", detail: "Replenishment order, supplier inquiry, VIP outreach — each one drafted with evidence. You review and approve." },
       ]}
       capabilities={[
@@ -43,13 +43,8 @@ export function RetailContent() {
         { title: "Reorder alerts based on actual demand", desc: "Inventory signals connected to real sales velocity, not static thresholds set six months ago." },
       ]}
       governance="Recovery offers and outbound messages require your approval before sending. Every action is logged."
-      connectors={["Shopify", "WooCommerce", "NetSuite", "Zendesk", "Loop", "Gorgias", "Klaviyo", "Stripe"]}
+      connectors={["Order records", "Inventory information", "Returns evidence", "Customer support history"]}
       metrics={["Customer Lifetime Value", "Return Rate", "Support Resolution Time", "Stock-Out Frequency"]}
-      outcomes={[
-        { stat: "5-7%", label: "Inventory Turn ↑" },
-        { stat: "4%", label: "Repeat Purchase ↑" },
-        { stat: "90 sec", label: "Resolution Time" },
-      ]}
     />
   );
 }

@@ -34,10 +34,10 @@ const valueItems = [
   {
     tag: "Scale governance",
     title: "Enterprise controls for regulated teams.",
-    description: "Tiered approvals, department isolation, audit trail exports, and governance controls for regulated teams.",
+    description: "Discuss approvals, access, records and governance needs with the product team. Details vary by configuration.",
     icon: Shield,
     color: "#f59e0b",
-    features: ["Role-based access", "Audit trail exports", "SOC 2 aligned practices"],
+    features: ["Discuss permissions for your team", "Ask which records can be exported", "Review governance practices with the product team"],
   },
   {
     tag: "Confirm before purchase",

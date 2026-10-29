@@ -5,7 +5,7 @@ import { SpineWorkspaceDetails } from "@/components/marketing/spine-workspace-de
 export const metadata: Metadata = {
   title: "SpineWorkspace Product Overview | Spine InnovTech",
   description:
-    "See editable dashboards, Canvas views and AI assistance connected to your business records with SpineWorkspace.",
+    "Learn how SpineWorkspace brings work and context from different apps together, while your tools keep the original records.",
   alternates: { canonical: "/product" },
 };
 

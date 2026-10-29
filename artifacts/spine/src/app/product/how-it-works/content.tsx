@@ -60,8 +60,8 @@ const intelligenceFeatures = [
   },
   {
     icon: TrendingUp,
-    title: "Continuous Monitoring",
-    desc: "Bound to Spine events — watches every normalized stream in real time.",
+    title: "Relevant changes",
+    desc: "Keep track of changes that matter to the work. Availability depends on the connected source.",
   },
 ];
 

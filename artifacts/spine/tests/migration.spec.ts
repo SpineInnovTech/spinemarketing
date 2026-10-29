@@ -4,7 +4,7 @@ test("corporate navigation, articles, contact draft, and mobile layout", async (
   const errors: string[] = [];
   page.on("pageerror", error => errors.push(error.message));
   await page.goto("/");
-  await expect(page.locator("h1")).toContainText("Connecting business context");
+  await expect(page.locator("h1")).toContainText("Your business context");
   await page.locator("h1").evaluate(async el => {
     await Promise.all(el.getAnimations({ subtree: true }).map(a => a.finished));
   });

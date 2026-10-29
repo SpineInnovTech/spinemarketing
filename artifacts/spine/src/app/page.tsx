@@ -3,13 +3,13 @@ import { Header } from "@/components/header-client"
 import { Footer } from "@/components/footer"
 import { InnovLabsHome } from "@/components/marketing/innovlabs-home"
 export const metadata: Metadata = {
-  title: "Spine InnovTech — Connecting Business Context for Humans and AI",
+  title: "Spine InnovTech — Your business context, for people and AI",
   description:
-    "Spine InnovTech connects your tools, people, and AI through shared business context—so teams can move from insight to action, with people in control.",
+    "Spine InnovTech connects your tools, people and AI around one shared picture of your business, so you move from facts to action with people in control.",
   alternates: { canonical: "/" },
   openGraph: {
     siteName: "Spine InnovTech",
-    title: "Connecting business context for humans and AI, with people in control.",
+    title: "Your business tools. Your business context. Your decisions. AI acts with your approval.",
     description:
       "Spine InnovTech connects your tools, people, and AI through shared business context—so teams can move from insight to action, with people in control.",
     images: [
@@ -17,13 +17,13 @@ export const metadata: Metadata = {
         url: "/og-share-2026-10.png",
         width: 1200,
         height: 630,
-        alt: "Spine InnovTech — Connecting business context for humans and AI, with people in control.",
+        alt: "Spine InnovTech — Your business tools. Your business context. Your decisions. AI acts with your approval.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Connecting business context for humans and AI, with people in control.",
+    title: "Your business tools. Your business context. Your decisions. AI acts with your approval.",
     description:
       "Spine InnovTech connects your tools, people, and AI through shared business context—so teams can move from insight to action, with people in control.",
     images: ["/og-share-2026-10.png"],

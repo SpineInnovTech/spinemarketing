@@ -109,7 +109,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
             </div>
             <div className="bg-[#E8F9F0] rounded-lg p-1.5 border border-[#12B76A]/40 shadow-2xs">
               <span className="text-[8px] font-bold text-[#12B76A] block">Results</span>
-              <span className="text-[7.5px] text-[#002B64] leading-tight block">Tracked numbers</span>
+              <span className="text-[7.5px] text-[#002B64] leading-tight block">Linked evidence</span>
             </div>
           </div>
 
@@ -158,8 +158,8 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
             {/* Context-assembled Work Item */}
             <div className="bg-[#F5FBFF] border border-[#D8ECFC] rounded-lg p-1.5">
               <div className="flex items-center justify-between text-[7.5px] font-bold text-[#002B64] mb-0.5">
-                <span>Acme Renewal · \$120k</span>
-                <span className="text-[#12B76A]">ARR +15%</span>
+                <span>Acme renewal</span>
+                <span className="text-[#12B76A]">Illustrative</span>
               </div>
               <p className="text-[7px] text-[#5E728B] leading-tight line-clamp-1">
                 Context assembled from Salesforce + Zendesk + Gmail
@@ -229,7 +229,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
           <span>One shared view of your information and what is connected</span>
         </div>
         <div className="flex items-center gap-4 text-[11px] font-medium text-[#0070DC]">
-          <span>People stay in control of every loop</span>
+          <span>People approve every important action</span>
         </div>
       </div>
     </div>

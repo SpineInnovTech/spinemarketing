@@ -36,7 +36,7 @@ const contactFAQs = [
   },
   {
     question: "Is my data safe with SpineWorkspace?",
-    answer: "SpineWorkspace is built to keep each company's data separate, store connection logins safely, and give people access based on their role. Exactly which protections and data rules apply depends on your setup, the tools you connect and your agreements — contact the product team to go through the controls and documents that fit your needs.",
+    answer: "The product team can walk you through the controls and documents relevant to your setup. The protections that apply depend on your configuration, the tools you connect and your agreements.",
   },
   {
     question: "Which tools do you connect?",
@@ -93,36 +93,38 @@ export function ContactContent({
     <>
       <PageHero
         badge="Contact Spine InnovTech"
-        headline="Tell us what you are working on."
-        subhead="Contact us about the company, our technology approach, partnerships, research, careers or a potential collaboration. A brief description of the problem or opportunity will help us understand where a conversation could be useful."
+        headline="Tell us what you're working on."
+        subhead="Contact us about the company, our technology, partnerships, research, careers or working together. A short note about your problem or idea helps us see where a conversation could help."
         primaryCta={{ label: "Use the form", href: "#contact-form" }}
         secondaryCta={{ label: "About SpineWorkspace", href: "/spineworkspace" }}
       />
 
-      <section className="border-t border-[#E5E5E5] bg-[#F3F6F9] py-20 px-6 md:px-16">
-        <div className="mx-auto max-w-[1100px]">
-          <div className="mx-auto grid max-w-4xl gap-5 sm:grid-cols-3">
+      <section className="border-t border-[#D6E8F8] bg-[#F0F8FF] px-5 py-16 sm:px-8 md:py-24">
+        <div className="mx-auto grid max-w-6xl items-start gap-10 lg:grid-cols-[.9fr_1.1fr] lg:gap-16">
+          <div className="order-2 lg:order-1">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-[#082B5E]">Ways to reach us</h2>
+          <div className="mt-6 grid gap-4">
             {[
               {
                 icon: MessageSquare,
-                title: "Evaluate SpineWorkspace",
-                desc: "For product questions, workflow evaluation, availability and getting started, contact the SpineWorkspace team.",
+                title: "Try SpineWorkspace",
+                desc: "For product questions, trying it on a real workflow, availability and getting started, contact the SpineWorkspace team.",
                 cta: "Contact the product team",
                 href: "https://spineworkspace.com/contact",
                 external: true,
               },
               {
                 icon: Mail,
-                title: "Email us",
-                desc: "General questions, architecture discussions, partnership inquiries or project scoping.",
+                title: "Send us a message",
+                desc: "General questions, technical conversations, partnerships or project planning.",
                 cta: "Use the form",
                 href: "#contact-form",
                 external: false,
               },
               {
                 icon: MapPin,
-                title: "Visit us",
-                desc: "Based in India. Please contact us to discuss meeting options.",
+                title: "Meet us",
+                desc: "We're based in India. Get in touch to arrange a meeting.",
                 cta: "Request a meeting",
                 href: "mailto:connect@spineworkspace.com?subject=Meeting%20Request",
                 external: true,
@@ -131,35 +133,35 @@ export function ContactContent({
               <motion.div
                 key={i}
                 {...fade(i * 0.1)}
-                className="group flex h-full flex-col items-center rounded-md border border-[#E5E5E5] bg-white p-8 text-center shadow-[0_1px_2px_rgba(0,0,0,0.04)] transition-shadow hover:shadow-[0_2px_8px_rgba(0,0,0,0.06)]"
+                className="group flex h-full flex-col items-start rounded-2xl border border-[#D6E8F8] bg-white p-5 text-left shadow-[0_8px_24px_rgba(8,43,94,0.04)] transition-shadow hover:shadow-[0_12px_30px_rgba(8,43,94,0.08)] sm:p-6"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-md bg-[#F3F6F9]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#EAF5FC]">
                   <Icon className="h-5 w-5 text-[#0176D3]" />
                 </div>
-                <h3 className="mt-5 text-[17px] font-semibold tracking-[-0.03em] text-[#032D60]">
+                <h3 className="mt-4 text-[17px] font-semibold tracking-[-0.03em] text-[#032D60]">
                   {title}
                 </h3>
-                <p className="mt-3 flex-1 text-[14px] leading-[1.6] text-[#444]">
+                <p className="mt-2 flex-1 text-[14px] leading-[1.7] text-[#4E607A]">
                   {desc}
                 </p>
                 {external ? (
                   <a
                     href={href}
-                    className="mt-6 inline-flex h-10 items-center gap-2 rounded-md bg-[#0176D3] px-5 text-[13px] font-semibold text-white hover:bg-[#0B5CAB]"
+                    className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#006FE8] px-4 text-[13px] font-semibold text-white hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006FE8]"
                   >
                     {cta} <ArrowRight className="h-3.5 w-3.5" />
                   </a>
                 ) : href.startsWith("#") ? (
                   <a
                     href={href}
-                    className="mt-6 inline-flex h-10 items-center gap-2 rounded-md bg-[#0176D3] px-5 text-[13px] font-semibold text-white hover:bg-[#0B5CAB]"
+                    className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#006FE8] px-4 text-[13px] font-semibold text-white hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006FE8]"
                   >
                     {cta} <ArrowRight className="h-3.5 w-3.5" />
                   </a>
                 ) : (
                   <Link
                     href={href}
-                    className="mt-6 inline-flex h-10 items-center gap-2 rounded-md bg-[#0176D3] px-5 text-[13px] font-semibold text-white hover:bg-[#0B5CAB]"
+                    className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-lg bg-[#006FE8] px-4 text-[13px] font-semibold text-white hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006FE8]"
                   >
                     {cta} <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
@@ -168,7 +170,8 @@ export function ContactContent({
             ))}
           </div>
 
-          <div id="contact-form" className="mx-auto mt-16 max-w-lg scroll-mt-28">
+          </div>
+          <div id="contact-form" className="order-1 min-w-0 scroll-mt-28 lg:order-2">
             <Suspense fallback={<LeadForm defaultIntent={defaultIntent} />}>
               <ContactIntentForm defaultIntent={defaultIntent} />
             </Suspense>

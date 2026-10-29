@@ -30,12 +30,12 @@ export function FinanceLeadersContent() {
         {
           label: "Revenue protection",
           before: "Finance finds out about a customer's problems after CS does. The collection call is already awkward.",
-          after: "Finance sees the same health signals as CS — in real time. Collections informed by the full customer picture.",
+          after: "Finance can review customer context alongside the information behind a payment decision.",
         },
       ]}
       dashboardCards={[
         { title: "Smart Collections Queue", desc: "Overdue invoices ranked by health and payment likelihood. AI drafts tone-appropriate messages. You approve before sending." },
-        { title: "Revenue Leak Dashboard", desc: "Billed-not-delivered and delivered-not-billed gaps — surfaced in real time, not at reconciliation." },
+        { title: "Review billing gaps", desc: "Compare delivered work and billing records, then review mismatches with the evidence behind them." },
         { title: "Cash Flow Intelligence", desc: "AI-weighted forecast using customer health, payment patterns, and engagement — not just invoice aging." },
         { title: "Write-Off Risk Panel", desc: "Accounts trending toward write-off flagged early with full context for informed decisions." },
         { title: "Dunning Governance", desc: "Every collection message reviewed and approved before sending. Tone matched to customer relationship and health." },
@@ -47,14 +47,8 @@ export function FinanceLeadersContent() {
         { title: "Cash flow forecasts from real signals", desc: "AI-weighted forecasts that account for customer health and payment history — not just what the spreadsheet says." },
       ]}
       governance="Every dunning message and write-off requires your approval. AI recommends — you control what goes out."
-      connectors={["QuickBooks", "NetSuite", "Sage", "Stripe", "Salesforce", "HubSpot", "Zendesk"]}
+      connectors={["Financial records", "Customer information", "Payment history", "Supporting evidence"]}
       metrics={["Days Sales Outstanding", "Bad Debt Rate", "Cash Forecast Accuracy", "Collection Efficiency"]}
-      outcomes={[
-        { stat: "12%", label: "Faster Cash Conversion" },
-        { stat: "100%", label: "Audit-Ready" },
-        { stat: "$250K+", label: "Saved per $10M ARR" },
-        { stat: "0", label: "Rogue Write-Offs" },
-      ]}
     />
   );
 }

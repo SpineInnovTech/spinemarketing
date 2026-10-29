@@ -13,24 +13,24 @@ export function OperationsContent() {
       accentColor="rgba(59,130,246,0.5)"
       beforeAfter={[
         {
-          before: "A project timeline slips by 3 days. The PM doesn't flag it. The client finds out when the deliverable is late.",
-          after: "Timeline drift detected on day one. AI alerts the PM with context and suggests a client update for approval.",
+          before: "A project dependency changes, but the rest of the team does not see the context behind it.",
+          after: "Bring the changed dependency and its related work into view. A person decides whether to update the plan.",
         },
         {
-          before: "Two senior developers are booked at 120%. You find out when they miss a deadline, not when you could have rebalanced.",
-          after: "Utilization signals fire when anyone exceeds 90%. AI suggests reallocation based on skills and priority.",
+          before: "A team has competing commitments and limited capacity.",
+          after: "Review commitments, availability and dependencies together before deciding how to rebalance work.",
         },
         {
           before: "Client asks 'where are we on the project?' You check Jira, then Harvest, then Slack, then email. Ten minutes to answer a simple question.",
-          after: "One view: timeline, budget, team utilization, client sentiment. Answer in 10 seconds, not 10 minutes.",
+          after: "Review the timeline, budget, team and open questions together before responding.",
         },
       ]}
       workflow={[
-        { title: "Connect your project tools", desc: "Jira, Asana, Monday, Harvest, Toggl — linked together. Every task, every hour, every milestone in one place." },
-        { title: "See real-time project health", desc: "Timeline, budget burn, and utilization — updated live. Green, yellow, or red for every project at a glance." },
+        { title: "Bring project context together", desc: "Review connected project information, including tasks, timelines, hours and milestones." },
+        { title: "Review project health", desc: "Look at timelines, budget and utilization together. What is available depends on your connected tools." },
         { title: "Exceptions surface automatically", desc: "Timeline slip + budget overrun + unanswered client email = signal. You see it before the client calls." },
         { title: "AI suggests the fix", desc: "Reassign a resource, adjust a timeline, draft a client update — AI proposes, you review the evidence and decide." },
-        { title: "Approve and execute", desc: "One click updates the project plan, sends the client notification, and creates follow-up tasks." },
+        { title: "Review and approve", desc: "Choose whether to proceed with a proposed follow-up. Available actions depend on your setup." },
       ]}
       capabilities={[
         { title: "One view of project health", desc: "Timeline, budget, team utilization, and client sentiment — all in one place. No more checking five tools." },
@@ -39,13 +39,8 @@ export function OperationsContent() {
         { title: "Client updates with full context", desc: "AI drafts status updates using actual project data — milestones, blockers, revised timelines. You approve before sending." },
       ]}
       governance="Status changes and client communications queue for your approval. No scope changes happen without sign-off."
-      connectors={["Asana", "Monday.com", "Jira", "Harvest", "Toggl", "Salesforce", "QuickBooks", "Slack", "Gmail"]}
+      connectors={["Project information", "Team commitments", "Customer records", "Delivery evidence"]}
       metrics={["Project Margin", "Utilization Rate", "On-Time Delivery %", "Client Satisfaction"]}
-      outcomes={[
-        { stat: "5%", label: "Higher On-Time" },
-        { stat: "10%", label: "Lower Overtime" },
-        { stat: "90%+", label: "Utilization" },
-      ]}
     />
   );
 }

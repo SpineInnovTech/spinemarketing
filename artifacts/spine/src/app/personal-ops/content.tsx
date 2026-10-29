@@ -307,7 +307,7 @@ export function PersonalOpsContent() {
                 num: "03",
                 title: "Promise and follow-up tracker",
                 quote: "Find promises and requests without a task yet.",
-                desc: "AI surfaces commitments without follow-ups. One click to create tasks.",
+                desc: "AI can surface commitments without follow-ups. Review a suggested task before deciding whether to create it.",
               },
               {
                 num: "04",

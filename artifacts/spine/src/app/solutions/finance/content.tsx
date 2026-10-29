@@ -20,7 +20,7 @@ export function FinanceIndustryContent() {
         {
           label: "Revenue leakage",
           before: "Billed-not-delivered and delivered-not-billed gaps found at quarter-end.",
-          after: "Gaps flagged in real time. Every mismatch surfaces as a signal before it becomes a write-off.",
+          after: "Bring billed work, delivery records and supporting evidence together so a person can review any gap.",
         },
         {
           label: "Cash forecast",
@@ -35,7 +35,7 @@ export function FinanceIndustryContent() {
       ]}
       dashboardCards={[
         { title: "Collections Risk Panel", desc: "Overdue invoices ranked by customer health, not just aging. See who will pay and who needs escalation." },
-        { title: "Revenue Leak Detector", desc: "Billed-not-delivered and delivered-not-billed gaps — surfaced automatically, updated in real time." },
+        { title: "Review billing gaps", desc: "Compare delivered work and billing records, then review any mismatch with its supporting evidence." },
         { title: "Cash Flow Forecast", desc: "AI-weighted forecasts based on health, payment history, and engagement — not just what's on the invoice." },
         { title: "Dunning Queue", desc: "AI-drafted collection messages with tone matched to customer relationship. Your approval required before sending." },
         { title: "Write-Off Risk", desc: "Accounts trending toward write-off flagged early. Full context for the decision — support history, usage, engagement." },
@@ -47,14 +47,8 @@ export function FinanceIndustryContent() {
         { title: "Forecast cash flow from real signals", desc: "AI predicts collection probability using customer health, not just invoice aging." },
       ]}
       governance="Dunning and write-off decisions require your approval. AI analyzes and recommends — you control what happens."
-      connectors={["QuickBooks", "NetSuite", "Sage", "Stripe", "Salesforce", "HubSpot", "Zendesk"]}
+      connectors={["Invoices", "Payments", "Cash records", "Reconciliation evidence"]}
       metrics={["Days Sales Outstanding", "Bad Debt Rate", "Cash Forecast Accuracy", "Collection Efficiency"]}
-      outcomes={[
-        { stat: "12%", label: "Lower DSO" },
-        { stat: "$250K+", label: "Saved per $10M ARR" },
-        { stat: "100%", label: "Audit-Ready" },
-        { stat: "2×", label: "Faster Collections" },
-      ]}
     />
   );
 }

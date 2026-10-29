@@ -154,9 +154,9 @@ export function PageHero({
   );
 
   return (
-    <section className="relative flex min-h-[560px] flex-col justify-center overflow-x-clip border-b border-[#D6E8F8] bg-gradient-to-b from-[#EBF7FF] via-[#F4FAFF] to-white pt-[104px] pb-14 sm:pb-16 lg:min-h-[600px] lg:pt-[120px] lg:pb-20">
+    <section className="relative flex min-h-[520px] flex-col justify-center overflow-x-clip border-b border-[#D6E8F8] bg-gradient-to-b from-[#EBF7FF] via-[#F4FAFF] to-white pt-[104px] pb-16 sm:pb-20 lg:min-h-[570px] lg:pt-[120px] lg:pb-24">
       <HeroBackdrop ice={ice} />
-      <div className="relative mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-12">
+      <div className="relative mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-12">
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,0.48fr)_minmax(0,0.52fr)] lg:items-center lg:gap-12">
           <div className="min-w-0 text-left">
             {badge ? (
@@ -197,7 +197,7 @@ export function PageHero({
                   {primaryCta && (
                     <Button
                       size="lg"
-                      className="h-11 rounded-xl bg-gradient-to-b from-[#006FE8] to-[#0055B8] px-6 text-[14px] font-semibold text-white shadow-[0_6px_18px_-3px_rgba(0,111,232,0.35)] hover:from-[#0062CC] hover:to-[#00489E] hover:shadow-[0_10px_24px_-4px_rgba(0,111,232,0.45)] transition-all"
+                      className="h-12 rounded-xl bg-[#006FE8] px-6 text-[14px] font-semibold text-white shadow-[0_6px_18px_-3px_rgba(0,111,232,0.24)] transition-colors hover:bg-[#0055B8] focus-visible:ring-2 focus-visible:ring-[#006FE8] focus-visible:ring-offset-2 motion-reduce:transition-none"
                       asChild
                     >
                       {primaryCta.href.startsWith("http") ? (
@@ -217,7 +217,7 @@ export function PageHero({
                     <Button
                       size="lg"
                       variant="outline"
-                      className="h-11 rounded-xl border border-[#C5D8EC] bg-white px-6 text-[14px] font-semibold text-[#032D60] shadow-2xs hover:border-[#006FE8] hover:bg-[#F3F8FE] transition-all"
+                      className="h-12 rounded-xl border border-[#A8BED5] bg-white px-6 text-[14px] font-semibold text-[#032D60] shadow-2xs hover:border-[#006FE8] hover:bg-[#F3F8FE] focus-visible:ring-2 focus-visible:ring-[#006FE8] focus-visible:ring-offset-2 motion-reduce:transition-none"
                       asChild
                     >
                       {secondaryCta.href.startsWith("http") ? (

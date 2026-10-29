@@ -1,6 +1,5 @@
 import Link from "@/lib/next-compat/link";
 import { ArrowRight, Check } from "lucide-react";
-import type { ReactNode } from "react";
 import { BorderBeam } from "@/components/ui/border-beam";
 
 const comparisons = [
@@ -10,7 +9,7 @@ const comparisons = [
   ["Workflow automation", "Context and review before authorized actions, with observed outcomes afterward."],
 ] as const;
 
-export function WorkspaceSubscriptionValue({ accountActions }: { accountActions?: ReactNode } = {}) {
+export function WorkspaceSubscriptionValue() {
   return (
     <>
       <section id="why" aria-labelledby="workspace-subscription-title" className="scroll-mt-24 border-t border-[#D6E8F8] bg-white py-16 text-[#082B5E] sm:py-20">
@@ -23,7 +22,15 @@ export function WorkspaceSubscriptionValue({ accountActions }: { accountActions?
           <p className="mt-5 max-w-[760px] text-[length:var(--marketing-body-size)] leading-[1.85] text-[#4E607A]">Your tools hold the records. SpineWorkspace brings the context, working views and decisions together.</p>
           <div className="relative mt-8 overflow-hidden rounded-2xl border border-[#CBE5FA] bg-white shadow-[0_8px_30px_-10px_rgba(0,111,232,0.08)]">
             <BorderBeam size={200} duration={16} />
-            <table className="w-full border-collapse text-left text-sm leading-7">
+            <div className="space-y-3 p-4 md:hidden">
+              {comparisons.map(([existing, value]) => (
+                <article key={existing} className="rounded-xl border border-[#D6E8F8] bg-[#F8FBFF] p-4">
+                  <h3 className="text-sm font-semibold text-[#082B5E]">{existing}</h3>
+                  <p className="mt-2 text-sm leading-6 text-[#4E607A]">{value}</p>
+                </article>
+              ))}
+            </div>
+            <table className="hidden w-full border-collapse text-left text-sm leading-7 md:table">
               <caption className="sr-only">How SpineWorkspace complements existing application categories</caption>
               <thead className="bg-[#F0F8FF]"><tr><th scope="col" className="w-2/5 px-4 py-4 font-semibold sm:px-6">What you already use</th><th scope="col" className="px-4 py-4 font-semibold sm:px-6">What SpineWorkspace adds</th></tr></thead>
               <tbody>
@@ -52,15 +59,13 @@ export function WorkspaceSubscriptionValue({ accountActions }: { accountActions?
           </div>
           <div className="relative overflow-hidden rounded-2xl border border-[#CBE5FA] bg-white p-6 shadow-[0_18px_48px_-12px_rgba(0,111,232,0.12)] sm:p-8">
             <BorderBeam size={220} duration={14} />
-            <p className="font-mono text-[11px] font-semibold uppercase tracking-[.2em] text-[#006FE8]">SpineWorkspace Platform · Commercial Access</p>
-            <p className="mt-5 text-[length:min(2.8rem,var(--marketing-title-size))] font-semibold leading-tight tracking-[-.04em]">Usage-Governed<span className="text-base font-medium tracking-normal block text-[#4E607A] mt-1">Starting with permanent free host-discovery</span></p>
-            <p className="mt-3 text-sm font-semibold text-[#4E607A]">Scale based on connected systems of record and sync streams</p>
-            <p className="mt-4 text-sm leading-7 text-[#4E607A]">Interactive pricing calculator, connector allowances, and self-service signup are hosted directly on the product site.</p>
+            <p className="font-mono text-[11px] font-semibold uppercase tracking-[.2em] text-[#006FE8]">SpineWorkspace · Plans and access</p>
+            <h3 className="mt-5 text-[length:min(2rem,var(--marketing-title-size))] font-semibold leading-tight tracking-[-.04em]">A clearer start. A better handoff.</h3>
+            <p className="mt-4 text-sm leading-7 text-[#4E607A]">Plans and sign-up are on the product website. Start with one renewal, handoff or team review and compare how clearly the work moves.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href="https://spineworkspace.com/pricing" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#006FE8] px-5 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(0,111,232,0.25)] transition-colors hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Calculate Pricing on spineworkspace.com <ArrowRight className="h-4 w-4" aria-hidden /></a>
-              <Link href="/contact" className="inline-flex min-h-12 items-center gap-2 rounded-sm px-2 text-sm font-semibold text-[#006FE8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Contact architecture <ArrowRight className="h-4 w-4" aria-hidden /></Link>
+              <a href="https://spineworkspace.com/pricing" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#006FE8] px-5 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(0,111,232,0.25)] transition-colors hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">See pricing on spineworkspace.com <ArrowRight className="h-4 w-4" aria-hidden /></a>
+              <Link href="/contact" className="inline-flex min-h-12 items-center gap-2 rounded-sm px-2 text-sm font-semibold text-[#006FE8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Contact Spine InnovTech <ArrowRight className="h-4 w-4" aria-hidden /></Link>
             </div>
-            {accountActions}
           </div>
         </div>
       </section>

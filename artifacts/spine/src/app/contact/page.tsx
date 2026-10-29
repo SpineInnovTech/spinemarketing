@@ -9,12 +9,12 @@ import { BreadcrumbJsonLd } from "@/components/structured-data"
 export const metadata: Metadata = {
   title: "Contact | Spine InnovTech",
   description:
-    "Book a demo or request a connector. We connect your tools live.",
+    "Contact Spine InnovTech about the company, our technology, partnerships, research or careers. Product questions go to the SpineWorkspace team.",
   alternates: { canonical: "/contact" },
   openGraph: {
     siteName: "Spine InnovTech",
     title: "Contact | Spine InnovTech",
-    description: "Book a demo or ask us to connect a tool. We connect your tools live.",
+    description: "Contact Spine InnovTech about the company, technology, partnerships, research or careers.",
     images: [{ url: "/og-share-2026-10.png", width: 1200, height: 630, alt: "SpineWorkspace" }],
   },
 }

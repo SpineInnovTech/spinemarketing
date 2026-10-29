@@ -27,8 +27,8 @@ export function CareersContent() {
       <PageHero
         tone="ice"
         badge="People who build"
-        headline="Help business work retain its meaning."
-        subhead="We are interested in people who care about difficult systems problems and the everyday responsibilities those systems support. Our work brings together integration architecture, business context, AI collaboration, governance and product engineering."
+        headline="Help business work keep its meaning."
+        subhead="We want people who enjoy hard systems problems and care about the everyday work those systems support. Our work covers connecting systems, business context, people and AI working together, safe approvals and product engineering."
         primaryCta={{ label: "Introduce yourself", href: "/contact?topic=careers" }}
         secondaryCta={{ label: "Read how we think", href: "/about" }}
       />
@@ -40,7 +40,7 @@ export function CareersContent() {
         </div>
         <div>
           <p className="text-[length:min(17px,var(--marketing-body-size))] leading-[1.9] text-[#536883]">
-            How do records become useful context? How does a person understand why an AI proposed an action? How does authority remain clear as work moves between environments? How can the next person continue without reconstructing every decision?
+            How do records become useful context? How does a person see why an AI suggested something? How do we keep it clear who decides as work moves between tools? How can the next person carry on without rebuilding every decision?
           </p>
           <p className="mt-5 text-[length:min(17px,var(--marketing-body-size))] leading-[1.9] text-[#536883]">
             These questions reward careful engineering, curiosity about real work and a willingness to test assumptions against evidence.

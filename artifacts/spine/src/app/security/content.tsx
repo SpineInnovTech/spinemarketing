@@ -31,8 +31,8 @@ const securityFeatures = [
   },
   {
     icon: KeyRound,
-    title: "Role-based access control",
-    desc: "Policy and role boundaries are designed to govern which capabilities and data may be accessed.",
+    title: "Access boundaries",
+    desc: "Role and policy boundaries should be reviewed against the tools and setup you plan to use.",
   },
   {
     icon: Users,
@@ -46,8 +46,8 @@ const securityFeatures = [
   },
   {
     icon: FileCheck,
-    title: "Approval before consequential actions",
-    desc: "Consequential execution should require authorization under the relevant policy.",
+    title: "Approval and authority",
+    desc: "Confirm which actions require approval and how authority is configured in your environment.",
   },
   {
     icon: ClipboardCheck,
@@ -70,8 +70,8 @@ const principles = [
     desc: "Require authentication, scoped permissions and policy checks at execution boundaries.",
   },
   {
-    title: "You stay in control, always",
-    desc: "Clear authority and accountability are part of the architecture.",
+    title: "Clear responsibility",
+    desc: "People remain accountable for decisions. Review how approval and execution work in your setup.",
   },
 ];
 

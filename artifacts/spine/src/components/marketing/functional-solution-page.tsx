@@ -22,7 +22,7 @@ export function FunctionalSolutionPage({ solution }: { solution: PublicSolution 
         art={
           <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5">
             <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">
-              Illustrative work context · not a live customer record
+              Illustrative example · not a live customer record
             </p>
             <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">{solution.name}</h2>
             <dl className="mt-4 space-y-3 text-[14px]">

@@ -49,14 +49,14 @@ const approvalTiers = [
 ];
 
 const safetyMechanisms = [
-  { label: "Department-Scoped Access", desc: "AI cannot access unauthorized departments. Enforced before any action surfaces." },
-  { label: "Immutable Audit Trail", desc: "Append-only log of every approval decision. Timestamped and traceable." },
-  { label: "Emergency Override", desc: "Traceable exception handling with mandatory governance logging." },
+  { label: "Access boundaries", desc: "Ask how access boundaries work in your configuration." },
+  { label: "Decision records", desc: "Ask which approval records are available for your setup." },
+  { label: "Exception handling", desc: "Discuss how exceptions are handled and recorded." },
 ];
 
 const virtualState = [
-  { title: "Always-Current Context", desc: "Real-time representation of your entire work context from one screen." },
-  { title: "Live Synchronization", desc: "Updates appear as they happen — no manual refresh needed." },
+  { title: "Connected context", desc: "Review relevant information from connected sources in one view." },
+  { title: "Source-dependent updates", desc: "Update timing depends on the connected tools and your setup." },
   { title: "Context Persistence", desc: "Survives refreshes and device switches. Never starts from scratch." },
 ];
 

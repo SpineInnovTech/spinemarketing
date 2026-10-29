@@ -49,7 +49,7 @@ const comparisons = [
   },
   {
     before: "Board deck assembled manually",
-    after: "Reports build from live data",
+    after: "Prepare a report using the information your team provides",
   },
   {
     before: "Forecasts from last month's spreadsheet",
@@ -69,7 +69,7 @@ const fourViews = [
   {
     icon: User,
     role: "For Founders",
-    desc: "ARR, cash, and risk — one screen, real time.",
+    desc: "Review ARR, cash and potential risks together.",
   },
   {
     icon: Building2,
@@ -91,7 +91,7 @@ const fourViews = [
 const dayOneOutcomes = [
   "Cross-system operating view — assembled automatically",
   "Role-specific dashboards — same data, different lenses",
-  "Board decks that build from live data",
+  "Board summaries prepared for review",
   "Risk signals surfaced early with cross-system evidence",
   "AI reasons across your business — waits for approval",
   "Day-one value — no months of implementation",
@@ -190,9 +190,9 @@ function HeroBusinessOpsVisual() {
         </span>
         <div className="flex items-center gap-4">
           {[
-            { val: "12", label: "Tools" },
-            { val: "4", label: "Views" },
-            { val: "Real-time", label: "Sync" },
+            { val: "Connected", label: "Tools" },
+            { val: "Shared", label: "Views" },
+            { val: "Together", label: "Context" },
           ].map((stat, i) => (
             <React.Fragment key={stat.label}>
               {i > 0 && <div className="h-6 w-px bg-white/20" />}
@@ -360,7 +360,7 @@ function OpsViewVisual() {
               Operating Dashboard
             </div>
             <div className="text-[12px] font-medium text-muted-foreground">
-              All systems &middot; Real-time
+              Illustrative view &middot; Connected sources
             </div>
           </div>
           <div className="flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5">
@@ -445,7 +445,7 @@ function OpsViewVisual() {
 
 const opsApprovalItems = [
   {
-    title: "Generate board deck from live data",
+    title: "Prepare a board summary for review",
     status: "Awaiting approval",
     type: "action",
   },
@@ -1064,8 +1064,8 @@ export function BusinessOpsContent() {
               },
               {
                 num: "04",
-                title: "Board pack generation",
-                quote: "Generate a board-ready summary from live data for my approval.",
+                title: "Board summary",
+                quote: "Prepare a board-ready summary using the information my team provided, for my approval.",
                 desc: "AI drafts the write-up. You review, approve, and export.",
               },
             ].map(({ num, title, quote, desc }, i) => (

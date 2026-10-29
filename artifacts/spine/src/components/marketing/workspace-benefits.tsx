@@ -6,22 +6,22 @@ import { BlurFade } from "@/components/ui/blur-fade";
 const benefits = [
   {
     icon: Database,
-    title: "Governed business context",
-    body: "Connect the records you are allowed to use and bring up the evidence for the task. Keep each tool's permissions and where the information came from. Your existing tools stay the place of record.",
+    title: "Your business context, kept safe",
+    body: "Connect the records you're allowed to use and see the evidence for the task. Each tool keeps its own permissions, and you can see where each fact came from. Your tools keep the original records.",
     href: "/business-context",
     link: "Explore business context",
   },
   {
     icon: Layers3,
-    title: "One shared view across teams",
-    body: "Give Sales, Finance, Account Success and other teams their own view of the same shared business context, with each person seeing only what their role allows.",
+    title: "One shared view for every team",
+    body: "Sales, Finance, Account Success and other teams each get their own view of the same facts. Each person sees only what their role allows.",
     href: "/platform/spine-fabric",
     link: "Explore Spine Fabric",
   },
   {
     icon: PanelsTopLeft,
-    title: "Editable dashboards and documents",
-    body: "Edit draft records right from dashboards that show key numbers and let you act. Build documents, tables and charts from ready-made building blocks in Canvas, the place for shaping work.",
+    title: "Dashboards and documents you can edit",
+    body: "Change draft records straight from dashboards that show your key numbers. Build documents, tables and charts from ready-made blocks in Canvas.",
     href: "https://spineworkspace.com",
     link: "Explore SpineWorkspace Product",
   },
@@ -49,10 +49,10 @@ export function WorkspaceBenefits({ detailed = false }: { detailed?: boolean }) 
           What you get
         </p>
         <h2 id="workspace-benefits-title" className="mt-5 max-w-[760px] text-[length:var(--marketing-heading-size)] font-semibold leading-[1.2] tracking-[-.03em]">
-          Shared context. Views built for your role.
+          Shared facts. A view built for your job.
         </h2>
         <p className="mt-5 max-w-[760px] text-[length:var(--marketing-body-size)] leading-[1.85] text-[#4E607A]">
-          Bring the information behind the work into a workspace your team can use.
+          Put the information behind your work into a workspace your team can use.
         </p>
         <div className="mt-9 grid gap-5 lg:grid-cols-3">
           {benefits.map(({ icon: Icon, title, body, href, link }, index) => (
@@ -84,7 +84,7 @@ export function WorkspaceBenefits({ detailed = false }: { detailed?: boolean }) 
             </BlurFade>
           ))}
         </div>
-        <p className="mt-5 text-xs leading-6 text-[#596F89]">What you can see depends on the tools you connect, your role and what you are allowed to do.</p>
+          <p className="mt-5 text-xs leading-6 text-[#596F89]">What you see depends on the tools you connect, your role and your permissions.</p>
       </div>
     </section>
   );

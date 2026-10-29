@@ -9,7 +9,7 @@ import { absoluteUrl } from "@/lib/site-url";
 
 export const metadata: Metadata = {
   title: { absolute: "Technology Portfolio | Spine InnovTech" },
-  description: "Explore the Spine InnovTech technology portfolio: the SpineWorkspace product, Spine Fabric, Spine Twin and controlled execution.",
+  description: "The parts of SpineWorkspace in one place: the workspace, Spine Fabric, Spine Twin and approved actions, and how they fit together.",
   alternates: { canonical: "/portfolio" },
 };
 
@@ -56,8 +56,8 @@ export default function PortfolioPage() {
       <main id="main">
         <PageHero
           badge="Spine InnovTech / Portfolio"
-          headline="One direction. Connected capabilities."
-          subhead="Our portfolio is built around SpineWorkspace. The elements below describe an integrated product architecture, not a list of separately purchasable products or verified customer implementations."
+          headline="One aim. Connected parts."
+          subhead="Everything here is built around SpineWorkspace. These are parts of one product, not separate products to buy and not customer case studies."
           primaryCta={{ label: "Explore SpineWorkspace", href: "/spine-workspace" }}
           secondaryCta={{ label: "Platform architecture", href: "/platform" }}
         />

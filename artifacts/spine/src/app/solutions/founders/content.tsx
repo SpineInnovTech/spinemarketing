@@ -20,7 +20,7 @@ export function FoundersContent() {
         {
           label: "Board prep",
           before: "Three days of slide-building. CFO sends one version, CRO sends another. Numbers don't match. Scramble to reconcile.",
-          after: "One click. Board deck generated from live data — NRR, burn rate, pipeline coverage, top risks — with evidence links.",
+          after: "Prepare a board brief for review using the business context your team provides.",
         },
         {
           label: "Escalation",
@@ -39,22 +39,16 @@ export function FoundersContent() {
         { title: "Cash Runway", desc: "Burn rate, collections forecast, and revenue trajectory — connected to actual customer health, not just forecasts." },
         { title: "Monday Brief", desc: "A single-screen summary of what changed this week. Auto-generated every Monday with evidence links." },
         { title: "Escalation Queue", desc: "Critical signals from across the org — flagged for executive review with full context and recommended actions." },
-        { title: "Team Pulse", desc: "Cross-functional signal activity: how many risks surfaced, how many actions approved, how fast things are moving." },
+        { title: "Team Pulse", desc: "Review which risks surfaced and which actions have been approved." },
       ]}
       deepDives={[
-        { title: "Board-ready without the scramble", desc: "NRR, burn rate, cash runway, and pipeline coverage — pulled from your actual systems. One click, not three days of prep." },
-        { title: "Decisions backed by evidence", desc: "Every signal shows you the exact data behind it. When you act, you know why. When you share it with the board, they can verify." },
-        { title: "Full audit trail across the org", desc: "See every AI-suggested action — what was proposed, who approved it, what happened. Governance you can actually verify." },
+        { title: "Prepare for a board review", desc: "Bring goals, financial information, pipeline and open decisions together for review." },
+        { title: "Understand the evidence", desc: "See which information supports a suggested pattern and where questions remain." },
+        { title: "Keep decisions with the work", desc: "Carry the decision, owner and open next steps into the next handoff." },
       ]}
-      governance="You see what changed and why. No critical action happens without executive visibility. Full audit trail."
-      connectors={["Salesforce", "HubSpot", "Stripe", "QuickBooks", "Zendesk", "Jira", "Asana", "Slack"]}
+      governance="Review the information behind a decision and make clear who owns the next step. Important actions wait for the appropriate approval."
+      connectors={["Business goals", "Customer records", "Financial information", "Open decisions"]}
       metrics={["Net Revenue Retention", "Burn Rate", "Cash Runway", "Pipeline Coverage", "At-Risk Revenue"]}
-      outcomes={[
-        { stat: "30%", label: "Less Board Prep" },
-        { stat: "2×", label: "Decision Speed" },
-        { stat: "5%", label: "ARR Saved" },
-        { stat: "100%", label: "Audit-Ready" },
-      ]}
     />
   );
 }

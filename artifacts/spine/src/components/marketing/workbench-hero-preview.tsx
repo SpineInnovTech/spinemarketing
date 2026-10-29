@@ -235,7 +235,7 @@ export function WorkbenchHeroPreview() {
                     Operational Dashboards
                   </span>
                   <span className="font-mono text-[10px] font-semibold text-[#577592]">
-                    13 Domains
+                    Team views
                   </span>
                 </div>
                 <h3 className="mt-3 text-sm font-bold text-[#082B5E]">

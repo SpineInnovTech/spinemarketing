@@ -11,13 +11,13 @@ export function FinalCTA() {
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-[#CBE5FA] bg-[#F0F8FF] px-3 py-0.5 text-[11px] font-bold uppercase tracking-[.2em] text-[#006FE8]">
               <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" />
-              SPINE INNOVTECH / WHAT'S NEXT
+              Spine InnovTech · What's next
             </p>
             <h2 id="corporate-next-step" className="mt-5 max-w-[780px] text-[length:min(clamp(2.4rem,4.2vw,4.2rem),var(--marketing-heading-size))] font-semibold leading-[1.12] tracking-[-.055em] text-[#082B5E]">
-              Build on shared context, not disconnected tools.
+              Work from the full picture, not from ten tabs.
             </h2>
             <p className="mt-6 max-w-[700px] text-[16px] leading-[1.85] text-[#4E607A]">
-              Explore how our technology connects business context, human judgment and governed AI capability. Start with the company behind the thinking or meet SpineWorkspace, our flagship product.
+              See how Spine InnovTech brings your business information together, keeps people in charge, and lets AI help with your approval. Start with the company, or meet SpineWorkspace, our main product.
             </p>
           </div>
           <div className="flex flex-col items-start gap-3 lg:items-stretch">

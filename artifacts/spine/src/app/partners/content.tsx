@@ -5,19 +5,19 @@ import { PageHero } from "@/components/marketing/page-hero"
 const collaborationAreas = [
   {
     title: "Technology and AI tools",
-    body: "Explore safe, governed connections between business context and the AI tools, developer apps, business software and AI models teams already use.",
+    body: "Explore safe connections between business context and the AI tools, developer apps, business software and AI models teams already use.",
   },
   {
     title: "Integration and implementation expertise",
-    body: "Bring experience in the systems, operating processes and organizational boundaries that shape real deployments.",
+    body: "Bring experience with the systems, processes and team boundaries that shape real rollouts.",
   },
   {
     title: "Domain and workflow expertise",
-    body: "Help evaluate the context and decisions needed in Account Success and Technical Account Success, our first workflow priorities.",
+    body: "Help shape the context and decisions needed for Account Success and Technical Account Success, our first focus areas.",
   },
   {
     title: "Research and engineering",
-    body: "Explore questions in context quality, where information came from, continuity, delegated authority and checking outcomes.",
+    body: "Explore questions about context quality, where facts come from, carrying work forward, handing tasks to AI with limits and checking results.",
   },
 ]
 
@@ -27,9 +27,9 @@ export function PartnersContent() {
       <PageHero
         tone="ice"
         badge="Build with Spine InnovTech"
-        headline={"Connect your expertise to a shared\nfoundation for work."}
-        subhead="We welcome conversations with technology companies, integration specialists, service providers and researchers exploring how business context can remain useful across systems and AI environments. Bring a concrete problem, a relevant capability or a perspective that could improve how people work."
-        primaryCta={{ label: "Discuss a collaboration", href: "/contact?topic=partnership" }}
+        headline={"Bring your expertise to a shared\nfoundation for work."}
+        subhead="We'd like to talk with technology companies, integration specialists, service providers and researchers. If you're working on keeping business context useful across apps and AI tools, bring a real problem, a useful skill or a fresh view."
+        primaryCta={{ label: "Talk about working together", href: "/contact?topic=partnership" }}
       />
 
       <section className="mx-auto max-w-[1220px] px-5 py-24 sm:px-8 lg:py-32">

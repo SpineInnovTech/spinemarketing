@@ -19,7 +19,7 @@ const items = [
       "Priority-ranked overnight changes across all accounts",
       "Health score shifts with root cause attribution",
       "Renewal countdown with days-to-action urgency",
-      "One-click drill-down into any flagged account",
+      "Review the evidence behind a flagged account",
     ],
   },
   {

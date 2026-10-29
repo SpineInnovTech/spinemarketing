@@ -41,7 +41,7 @@ export type UseCasePageCopy = NarrativePageCopy & {
 export const pages = {
   spineworkspace: {
     meta: {
-      title: "SpineWorkspace — One Fabric, 13 Domain Workspaces",
+      title: "SpineWorkspace — One shared picture for your business",
       description:
         "SpineWorkspace brings authoritative truth and the context for the current task together. Source systems stay authoritative.",
       path: "/spineworkspace",
@@ -50,7 +50,7 @@ export const pages = {
       badge: "SpineWorkspace · Business Context Workbench",
       headline: "One business context. Every domain. Ready to work.",
       subhead:
-        "SpineWorkspace connects authorized source records into one governed business-context Fabric, projects role-relevant views across 13 domains and provides ready-built workflows. Original source systems remain authoritative.",
+        "SpineWorkspace brings together the business information people and AI need to understand the work. Your tools keep the original records, and people approve important actions.",
       primaryCta: { label: "See a workflow", href: "/product#how-it-works" },
       secondaryCta: { label: "Book a tailored demo", href: "/contact?intent=demo" },
     },
@@ -268,14 +268,14 @@ export const pages = {
 
   adaptiveWorkspace: {
     meta: {
-      title: "13 Domain Views from One Fabric | SpineWorkspace",
-      description: "See how Spine Fabric powers authorized, role-specific Workbench views without creating a separate data silo for each team.",
+      title: "Different team views from one shared picture | Spine InnovTech",
+      description: "See how each team can work from the same business context, with a view built for its role and permissions.",
       path: "/adaptive-workspace",
     },
     hero: {
-      badge: "ONE FABRIC · 13 DOMAINS",
-      headline: "Different domain views. One business context.",
-      subhead: "Sales, Account Success, Finance, Engineering, Operations and leadership use role-relevant views of the same governed business context. Supported standard work starts from prebuilt views rather than custom departmental development.",
+      badge: "One shared picture · A view for every team",
+      headline: "Different team views. One shared picture.",
+      subhead: "Sales, account success, finance, engineering, operations and leaders each get a view of the same facts, built for their job. Common work starts from ready-made views, not custom builds for each team.",
       primaryCta: { label: "Explore adaptive work", href: "/host-connected-environment" },
     },
     sections: [
@@ -562,7 +562,7 @@ export const pages = {
         headline: "What the platform is for.",
         cards: [
           { title: "One connection", description: "Connects the tools you already use. The tools keep the record.", href: "/platform/spine-fabric" },
-          { title: "How it works", description: "The tools keep the record. The workspace shows the work. A person decides, and an accepted change goes back.", href: "/platform/how-it-works" },
+          { title: "How it works", description: "Your tools keep the record. The workspace shows the work. A person decides, and an approved change goes back.", href: "/platform/how-it-works" },
           { title: "Integrations", description: "The apps, files, and conversations already in use.", href: "/platform/integrations" },
           { title: "The tools you already use", description: "Each tool stays itself. They do not have to talk to each other directly.", href: "/host-connected-environment" },
           { title: "Check the result", description: "Results are checked, not blindly trusted.", href: "/governance" },

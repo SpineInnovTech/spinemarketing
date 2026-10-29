@@ -24,22 +24,22 @@ const workflowSteps = [
   {
     phase: "Prepare",
     title: "Prepare the next step",
-    body: "The AI Twin prepares a renewal-risk summary and a proposed next action.",
+    body: "Spine Twin writes a short renewal-risk summary and suggests what to do next.",
   },
   {
     phase: "Review",
     title: "The person approves",
-    body: "The person reviews the proposal and approves the exact change to make.",
+    body: "Maya reads the suggestion and approves the exact change.",
   },
   {
     phase: "Review",
     title: "The change is executed",
-    body: "The approved update is made in the tool that owns the record.",
+    body: "The approved update goes into the tool that holds the record.",
   },
   {
     phase: "Review",
     title: "The record is kept",
-    body: "Show how the tool looks now, and the record kept of what was done.",
+    body: "You see the updated tool and a saved note of what was done.",
   },
 ] as const;
 
@@ -52,20 +52,20 @@ const principles = [
   },
   {
     icon: UserCheck,
-    title: "Your people keep the authority.",
-    body: "AI prepares the work. A person approves every important action before it happens.",
+    title: "Your people keep the decisions.",
+    body: "AI gets the work ready. A person approves every important action first.",
   },
   {
     icon: Workflow,
-    title: "Context continues with the work.",
-    body: "Context stays with the work, so the next step continues from where the last one left off.",
+    title: "The story stays with the work.",
+    body: "Your next step picks up where the last one stopped.",
   },
 ] as const;
 
 const problems = [
-  "Answers live in many tools, so the full picture is never in one place.",
-  "People copy facts between systems by hand, and detail gets lost.",
-  "AI can draft work, but no one can see what it used or approve it.",
+  "Answers sit in many tools, so nobody sees the full picture.",
+  "People copy facts from one app to another by hand, and details get lost.",
+  "AI can draft work, but you can't see what it used, and you can't approve it first.",
 ] as const;
 
 const container = "mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-12";
@@ -95,18 +95,18 @@ export function InnovLabsHome() {
             </BlurFade>
             <BlurFade delay={0.06} inView>
               <h1 id="company-title" className="font-display mt-4 text-[length:min(clamp(2.5rem,4.8vw,4.2rem),var(--marketing-title-size))] font-bold leading-[1.08] tracking-[-.015em] text-[#032D60]">
-                Connecting business context for humans and AI, with people in control.
+                Your business context, for people and AI. People stay in control.
               </h1>
             </BlurFade>
             <BlurFade delay={0.1} inView>
               <p className={body + " mt-4 max-w-[720px] mx-auto"}>
-                Spine InnovTech connects your tools, people, and AI through shared business context—so teams can move from insight to action, with people in control.
+                Spine InnovTech links your tools, your people and AI around one shared picture of your business. Your team moves from facts to action, and a person approves every step that matters.
               </p>
             </BlurFade>
             <BlurFade delay={0.14} inView>
               <div className="mt-6 flex flex-wrap justify-center gap-3">
                 <a href="#workflow" className={primaryButton}>
-                  See the workflow <ArrowRight className="h-4 w-4" aria-hidden />
+                  See how it works <ArrowRight className="h-4 w-4" aria-hidden />
                 </a>
                 <a href="https://spineworkspace.com" className={secondaryButton}>
                   Explore SpineWorkspace
@@ -137,8 +137,8 @@ export function InnovLabsHome() {
               <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" />
               SpineWorkspace
             </p>
-            <h2 id="home-spineworkspace-title" className={heading + " mt-4"}>Connected context. Human control. AI-ready.</h2>
-            <p className={body + " mt-4"}>Your tools. Your context. Your decisions.</p>
+            <h2 id="home-spineworkspace-title" className={heading + " mt-4"}>Your tools. Your context. Your decisions.</h2>
+            <p className={body + " mt-4"}>Facts brought together. People in control. Ready for AI.</p>
             <div className="mt-6 flex justify-center">
               <a href="https://spineworkspace.com" className={primaryButton}>
                 Explore SpineWorkspace <ArrowRight className="h-4 w-4" aria-hidden />
@@ -163,9 +163,9 @@ export function InnovLabsHome() {
               Illustrative example
             </span>
           </div>
-          <h2 id="home-workflow-title" className={heading + " mt-5 max-w-[820px]"}>One workflow, shown end to end.</h2>
+            <h2 id="home-workflow-title" className={heading + " mt-5 max-w-[820px]"}>One example, start to finish.</h2>
           <p className={body + " mt-4 max-w-[760px]"}>
-            A renewal for the Acme account. Maya, a customer success lead, works with her AI Twin across Salesforce, Zendesk and Gmail. The steps group under Connect, Prepare and Review.
+            Take a renewal for the Acme account. Maya leads customer success. She works with her AI helper, Spine Twin, across Salesforce, Zendesk and Gmail. The steps fall into three stages: Connect, Prepare and Review.
           </p>
 
           <div className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -196,7 +196,7 @@ export function InnovLabsHome() {
             <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" />
             How it stays governed
           </p>
-          <h2 id="home-principles-title" className={heading + " mt-5 max-w-[820px]"}>Three principles the product runs on.</h2>
+          <h2 id="home-principles-title" className={heading + " mt-5 max-w-[820px]"}>Three rules the product follows.</h2>
           <div className="mt-9 grid gap-5 md:grid-cols-3">
             {principles.map(({ icon: Icon, title, body: pbody }, index) => (
               <BlurFade key={title} delay={index * 0.06} inView className="h-full">
@@ -222,7 +222,7 @@ export function InnovLabsHome() {
           </p>
           <h2 id="home-audience-title" className={heading + " mt-5 max-w-[820px]"}>Built first for account and customer success teams.</h2>
           <p className={body + " mt-4 max-w-[760px]"}>
-            Renewals bring the account record, support history and contract terms into one reviewed next step, so the team can see the risk and act on it with authority.
+            For a renewal, you see the account record, support history and contract terms together. You spot the risk, review the next step and act on it with approval.
           </p>
           <p className="mt-5 text-sm leading-7 text-[#4E607A]">
             Other teams — sales, finance, operations and more —{" "}
@@ -243,7 +243,7 @@ export function InnovLabsHome() {
             </p>
             <h2 className={heading + " mt-3"}>From your tools to work that keeps going.</h2>
             <p className={body + " mt-4"}>
-              Three parts: your information brought together, Agentic Governance (AI prepares the work and a person approves it), and work that carries on from one AI tool to the next. More detail is on the platform pages.
+              Three parts. Your information in one place. AI that prepares and a person who approves. Work that carries on from one AI tool to the next. The platform pages have more detail.
             </p>
           </div>
           <CorporateArchitectureStoryboard />
@@ -260,11 +260,11 @@ export function InnovLabsHome() {
             </p>
             <h2 id="home-company-title" className={heading + " mt-5"}>The company behind SpineWorkspace.</h2>
             <p className={body + " mt-4"}>
-              Spine InnovTech builds the governed foundation for shared business context. SpineWorkspace is our flagship product.
+              Spine InnovTech builds the shared base that helps people and AI understand your business. SpineWorkspace is our main product.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/company" className={primaryButton}>
-                Discover our approach <ArrowRight className="h-4 w-4" aria-hidden />
+                See our approach <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
               <a href="https://spineworkspace.com" className={secondaryButton}>
                 Explore SpineWorkspace

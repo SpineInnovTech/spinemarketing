@@ -569,12 +569,12 @@ export function Header({
             initial={reduce ? false : { height: 0 }}
             animate={{ height: "auto" }}
             transition={reduce ? { duration: 0 } : { duration: 0.2, ease: "easeInOut" }}
-            className="max-h-[calc(100dvh-64px)] overflow-x-hidden overflow-y-auto border-t border-[#D9E4EF] bg-white lg:hidden"
+            className="fixed inset-x-0 top-16 bottom-0 overflow-x-hidden overflow-y-auto border-t border-[#D9E4EF] bg-white lg:hidden"
             role="dialog"
             aria-modal="true"
             aria-label="Site navigation"
           >
-            <div className="flex flex-col px-4 py-3">
+            <div className="flex min-h-full flex-col px-4 py-3">
               {navigation.map((nav) => {
                 if (nav.submenu) {
                   return (
@@ -608,7 +608,7 @@ export function Header({
                 );
               })}
 
-              <div className="mt-4 pb-4">
+              <div className="sticky bottom-0 mt-auto border-t border-[#D9E4EF] bg-white pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
                 <a
                   href={PRODUCT_URL}
                   onClick={closeMobile}

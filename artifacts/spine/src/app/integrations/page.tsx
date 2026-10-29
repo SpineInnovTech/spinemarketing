@@ -4,18 +4,17 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { FinalCTA } from "@/components/final-cta"
 import { IntegrationsContent } from "./content"
-import { TestimonialsSection } from "@/components/testimonials-section"
 import { BreadcrumbJsonLd } from "@/components/structured-data"
 
 export const metadata: Metadata = {
-  title: "Connected Ecosystems & Integrations | Spine InnovTech",
+  title: "Work across your tools | Spine InnovTech",
   description:
-    "Connect the systems your business already uses: CRM, support, finance, project tools, email and documents. Source systems stay authoritative.",
+    "See how SpineWorkspace can bring authorized information from different tools into one picture while each source keeps its records.",
   alternates: { canonical: "/integrations" },
   openGraph: {
     siteName: "Spine InnovTech",
-    title: "Connected Ecosystems & Integrations | Spine InnovTech",
-    description: "Connect business systems and assemble shared context for people and their Twin. Source systems stay authoritative.",
+    title: "Work across your tools | Spine InnovTech",
+    description: "Bring authorized information from different tools into one picture. Each source keeps its records and permissions.",
     images: [{ url: "/og-share-2026-10.png", width: 1200, height: 630, alt: "SpineWorkspace Integrations" }],
   },
 }
@@ -30,10 +29,6 @@ export default function IntegrationsPage() {
       <Header />
       <main id="main">
         <IntegrationsContent />
-        <TestimonialsSection
-          heading="Illustrative connector scenarios"
-          tag="Demonstration, not customer quotes"
-        />
         <FinalCTA />
       </main>
       <Footer />

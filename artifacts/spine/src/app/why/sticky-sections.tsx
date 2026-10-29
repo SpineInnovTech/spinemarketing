@@ -19,7 +19,7 @@ const painItems = [
     description: "Usage drops in one tool, support spikes in another, billing flags in a third. No single system sees the full picture.",
     icon: AlertTriangle,
     color: "#ef4444",
-    features: ["Cross-app signal detection", "Entity-level correlation", "Real-time anomaly surfacing"],
+    features: ["Cross-app signal detection", "Entity-level correlation", "Anomalies surfaced with evidence"],
   },
   {
     tag: "Blind AI",
@@ -35,7 +35,7 @@ const painItems = [
     description: "Records change overnight. Nobody approved it. The audit trail shows nothing. Trust erodes silently.",
     icon: ShieldAlert,
     color: "#8b5cf6",
-    features: ["Non-bypassable approval gate", "Full audit trails", "Evidence-first execution"],
+    features: ["Review before action", "Ask which actions are recorded", "Evidence to review before proceeding"],
   },
   {
     tag: "Disconnected teams",

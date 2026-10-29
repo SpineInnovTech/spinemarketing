@@ -11,7 +11,7 @@ import { FinalCTA } from "@/components/final-cta";
 import { InfrastructureStickyScroll } from "./sticky-sections";
 
 const firebaseCards = [
-  { title: "Live database", desc: "Updates each screen as the record changes, close to real time." },
+  { title: "Connected information", desc: "How quickly information appears depends on the connected source and setup." },
   { title: "Stays put", desc: "Survives refreshes, timeouts, and device switches." },
   { title: "Acts on changes", desc: "Work happens when something changes — no constant checking." },
 ];
@@ -45,16 +45,16 @@ export function InfrastructureContent() {
       <main id="main">
         <PageHero
           badge="Infrastructure"
-          headline="Six services. Worldwide. Close to real time."
+          headline="An architecture shaped around your setup."
           subhead="See what each service does and how SpineWorkspace is built. Where it runs, how fast it is, and how it recovers depend on your setup."
           primaryCta={{ label: "See the architecture", href: "/contact?intent=demo" }}
         />
 
         <Section variant="muted">
           <div className="grid gap-4 sm:grid-cols-3">
-            <KpiBlock label="Change to screen" value="Near real-time" detail="Updates keep coming" />
-            <KpiBlock label="Purpose-built services" value="6" detail="Each with one clear job" />
-            <KpiBlock label="Reach" value="Global" detail="Runs close to people worldwide" />
+            <KpiBlock label="Update timing" value="Source-dependent" detail="Varies by connected tool" />
+            <KpiBlock label="Architecture" value="Setup-specific" detail="Review the details with the team" />
+            <KpiBlock label="Deployment" value="Discuss options" detail="Availability depends on your requirements" />
           </div>
         </Section>
 

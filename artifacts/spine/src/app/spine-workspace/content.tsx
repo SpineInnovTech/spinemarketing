@@ -42,8 +42,8 @@ export function SpineWorkspaceOverviewContent() {
       <PageHero
         tone="ice"
         badge="A product by Spine InnovTech"
-        headline="SpineWorkspace"
-        subhead="Connected context. Human control. AI-ready. SpineWorkspace is the governed workspace where humans and AI share one view of the business, while your existing tools keep the record."
+        headline="One workspace where people and AI see the same picture."
+        subhead="SpineWorkspace is one workspace where people and AI understand your business together. Your tools keep the original records."
         principle="Your tools. Your context. Your decisions."
         primaryCta={{ label: "Explore SpineWorkspace", href: "https://spineworkspace.com" }}
         secondaryCta={{ label: "Understand our technology approach", href: "/platform" }}

@@ -63,14 +63,14 @@ export const headerNavigation: HeaderNavItem[] = [
         label: "Company overview",
         href: "/company",
         icon: Building2,
-        desc: "We build for the work between systems.",
+        desc: "Why we build for the work between your apps.",
         featured: true,
       },
       {
         label: "Our story",
         href: "/company#our-story",
         icon: BookOpen,
-        desc: "The experience behind the company.",
+        desc: "The experience that started the company.",
       },
       {
         label: "Founder",
@@ -88,7 +88,7 @@ export const headerNavigation: HeaderNavItem[] = [
         label: "Careers",
         href: "/careers",
         icon: Briefcase,
-        desc: "Help business work retain its meaning.",
+        desc: "Help business work keep its meaning.",
       },
     ],
   },
@@ -100,32 +100,32 @@ export const headerNavigation: HeaderNavItem[] = [
         label: "Technology overview",
         href: "/platform",
         icon: Layers,
-        desc: "One architecture for connected business work.",
+        desc: "How the pieces fit together.",
         featured: true,
       },
       {
         label: "Shared business context",
         href: "/platform#business-context",
         icon: Boxes,
-        desc: "Preserve where information came from. Explain why it matters.",
+        desc: "Keep track of where each fact came from.",
       },
       {
-        label: "Authority & execution",
+        label: "Approvals and actions",
         href: "/platform#governed-execution",
         icon: ShieldCheck,
-        desc: "Keep each responsibility explicit.",
+        desc: "Know who decides each step.",
       },
       {
-        label: "Work continuity",
+        label: "Work that carries on",
         href: "/platform#work-continuity",
         icon: Waypoints,
-        desc: "A handoff should preserve meaning and recheck permission.",
+        desc: "Handoffs keep the story and check permission again.",
       },
       {
         label: "SpineWorkspace overview",
         href: "/spine-workspace",
         icon: LayoutGrid,
-        desc: "The governed workspace where humans and AI share one view.",
+        desc: "The workspace where people and AI see the same picture.",
       },
     ],
   },
@@ -134,23 +134,23 @@ export const headerNavigation: HeaderNavItem[] = [
     href: "/about",
     submenu: [
       {
-        label: "Engineering principles",
+        label: "How we build",
         href: "/about",
         icon: Compass,
-        desc: "Intelligence needs context. Action needs authority.",
+        desc: "AI needs context. Actions need approval.",
         featured: true,
       },
       {
-        label: "Trust & governance",
+        label: "Trust and safety",
         href: "/trust",
         icon: ShieldCheck,
-        desc: "Trust depends on clear boundaries and visible evidence.",
+        desc: "Clear limits and visible evidence.",
       },
       {
         label: "Responsible AI",
         href: "/responsible-ai",
         icon: Sparkles,
-        desc: "Give AI useful context. Keep authority explicit.",
+        desc: "Useful context for AI. Clear limits on what it may do.",
       },
     ],
   },
@@ -225,5 +225,5 @@ export const footerUtilityLinks: { name: string; href: string }[] = [
   { name: "Site map", href: "/site-map" },
 ];
 
-export const COMPANY_TAGLINE = "Connecting business context for humans and AI, with people in control.";
-export const PRODUCT_ONELINER = "SpineWorkspace is the governed workspace where humans and AI share one view of the business, while your existing tools remain the systems of record.";
+export const COMPANY_TAGLINE = "Connecting your business information for people and AI, with people in control.";
+export const PRODUCT_ONELINER = "SpineWorkspace is one workspace where people and AI see the same picture of your business. Your tools keep the original records.";

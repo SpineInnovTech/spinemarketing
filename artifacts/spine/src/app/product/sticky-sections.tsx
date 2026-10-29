@@ -40,7 +40,7 @@ const scrollItems = [
       "Priority-ranked overnight changes across portfolio",
       "Health score shifts with root cause attribution",
       "Renewal risk alerts with days-to-action countdown",
-      "One-click drill-down into any flagged account",
+      "Review signal details for a flagged account",
     ],
   },
   {
@@ -53,13 +53,13 @@ const scrollItems = [
       "Confidence scores and source evidence on every suggestion",
       "Bulk approve or individual review workflows",
       "Rejection feedback improves future AI accuracy",
-      "Full audit trail of every approved and rejected action",
+      "Ask which approved and rejected actions are recorded in your setup",
     ],
   },
   {
     tag: "Portfolio Health",
     title: "See risk and opportunity across all accounts",
-    description: "Portfolio-wide health dashboard with expansion signals, churn risk, and renewal forecasts — all computed from live data.",
+    description: "A portfolio view that brings available account information, renewal context, and potential risks together for review.",
     icon: BarChart3,
     color: "#3b82f6",
     features: [

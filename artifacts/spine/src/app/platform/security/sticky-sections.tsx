@@ -13,15 +13,15 @@ import {
 } from "lucide-react";
 
 const items = [
-  { icon: Shield, label: "SOC 2 aligned", description: "Governance-ready practices. No certification claimed.", color: "#2dd4bf" },
-  { icon: Lock, label: "AES-256", description: "Encryption at rest and in transit for all data.", color: "#3b82f6" },
-  { icon: Eye, label: "Audit Trail", description: "Append-only audit log of every read, write, and approval.", color: "#8b5cf6" },
-  { icon: Key, label: "Access Control", description: "Role-based permissions with department isolation.", color: "#fbbf24" },
+  { icon: Shield, label: "Governance practices", description: "Discuss the controls relevant to your setup.", color: "#2dd4bf" },
+  { icon: Lock, label: "Encryption", description: "Ask which encryption controls apply to your deployment.", color: "#3b82f6" },
+  { icon: Eye, label: "Audit records", description: "Ask which records are available for your configuration.", color: "#8b5cf6" },
+  { icon: Key, label: "Access controls", description: "Confirm which permissions and access boundaries your setup supports.", color: "#fbbf24" },
   { icon: Server, label: "Data Residency", description: "Multi-region deployment is not available yet.", color: "#ef4444" },
-  { icon: FileCheck, label: "Compliance Export", description: "Audit trail export on demand for review.", color: "#f97316" },
-  { icon: AlertTriangle, label: "Anomaly Detection", description: "Unusual access patterns flagged in real-time.", color: "#ec4899" },
-  { icon: Fingerprint, label: "MFA Enforcement", description: "Multi-factor authentication on all admin actions.", color: "#14b8a6" },
-  { icon: Globe, label: "Edge Security", description: "DDoS protection and rate limiting at the edge.", color: "#06b6d4" },
+  { icon: FileCheck, label: "Compliance records", description: "Ask which records are available for your configuration.", color: "#f97316" },
+  { icon: AlertTriangle, label: "Monitoring", description: "Confirm which monitoring and alerting options are available.", color: "#ec4899" },
+  { icon: Fingerprint, label: "Identity controls", description: "Ask which identity and admin-access controls your setup supports.", color: "#14b8a6" },
+  { icon: Globe, label: "Network protections", description: "Discuss available network protections for your deployment.", color: "#06b6d4" },
 ];
 
 export function SecurityGather() {

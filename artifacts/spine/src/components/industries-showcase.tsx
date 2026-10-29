@@ -59,7 +59,7 @@ const industries: Industry[] = [
     icon: Briefcase, name: "Professional Services", href: "/solutions/professional-services",
     tagline: "Utilization, scope, billing — governed and traceable.",
     pain: "Consultant utilization and project margins tracked in spreadsheets.",
-    result: "Real-time project health with margin alerts per engagement.",
+    result: "A project view that brings utilization, scope and billing together.",
     color: "#06b6d4", bg: "rgba(6,182,212,0.12)",
   },
   {

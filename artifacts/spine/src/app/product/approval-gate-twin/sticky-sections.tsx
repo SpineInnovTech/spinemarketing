@@ -25,7 +25,7 @@ const scrollItems = [
       "Source data links on every AI suggestion",
       "Confidence percentage with contributing factors",
       "Similar past decisions and their outcomes",
-      "One-click to view the underlying signal chain",
+      "Review the information behind a suggested signal",
     ],
   },
   {

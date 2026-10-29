@@ -4,7 +4,6 @@ import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { MagicCard } from "@/components/ui/magic-card";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { WorkbenchHeroPreview } from "./workbench-hero-preview";
-import { WorkspaceAuthActions } from "./workspace-auth-actions";
 import { WorkspaceBenefits, WorkspaceSolutions } from "./workspace-benefits";
 import { WorkspaceSubscriptionValue } from "./workspace-subscription-value";
 import { WorkbenchViewExplorer } from "./workbench-view-explorer";
@@ -34,14 +33,14 @@ export function SpineWorkspaceDetails() {
             <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" />
             <AnimatedShinyText shimmerWidth={140}>SPINEWORKSPACE · YOUR TEAM AND AI, IN CONTEXT</AnimatedShinyText>
           </p>
-          <h1 id="product-title" className="mt-5">A workspace for connected business work.</h1>
+          <h1 id="product-title" className="mt-5">One workspace for work that spans many apps.</h1>
           <p className="innovtech-hero-description">
-            Bring records and evidence from your tools into editable dashboards and Canvas.
-            Your AI Twin prepares the next step; your team stays in control.
+            Bring records and evidence from your tools into dashboards you can work in, and into Canvas.
+            Spine Twin gets the next step ready. Your team decides.
           </p>
           <div className="innovtech-actions mt-6">
-            <a href="https://spineworkspace.com" className="innovtech-button">Explore SpineWorkspace Platform <ArrowRight size={18} aria-hidden /></a>
-            <a href="https://spineworkspace.com/pricing" className="innovtech-text-link">View Product Pricing &amp; Plans <ArrowRight size={18} aria-hidden /></a>
+            <a href="https://spineworkspace.com" className="innovtech-button">Explore SpineWorkspace <ArrowRight size={18} aria-hidden /></a>
+            <a href="https://spineworkspace.com/pricing" className="innovtech-text-link">See plans and pricing <ArrowRight size={18} aria-hidden /></a>
           </div>
         </div>
         <div className="relative z-10 min-w-0">
@@ -58,8 +57,8 @@ export function SpineWorkspaceDetails() {
 
       <section id="how-it-works" aria-labelledby="product-workflow-title" className="innovtech-section innovtech-white-section scroll-mt-24">
         <p className="innovtech-eyebrow">How the workspace works</p>
-        <h2 id="product-workflow-title">Understand the situation. Prepare the next step.</h2>
-        <p className="innovtech-section-intro">For a renewal review, relate the customer’s contract, invoice and service incident. Account Success, Finance and Engineering see the permitted evidence through their own views of the same Fabric.</p>
+        <h2 id="product-workflow-title">Understand the situation. Get the next step ready.</h2>
+        <p className="innovtech-section-intro">For a renewal review, link the customer's contract, invoice and a recent service problem. Account Success, Finance and Engineering each see the evidence they're allowed to, in their own view of the same facts.</p>
         <div className="mx-auto mt-10 grid max-w-[1160px] gap-5 text-left md:grid-cols-3">
           {workflow.map(({ title, body }, index) => (
             <BlurFade key={title} delay={index * 0.06} inView className="h-full">
@@ -71,7 +70,7 @@ export function SpineWorkspaceDetails() {
             </BlurFade>
           ))}
         </div>
-        <p className="mx-auto mt-7 max-w-[850px] text-sm leading-7 text-[#4E607A]">Spine Network is designed to carry context and work checkpoints across compatible AI hosts. Each host independently verifies identity, tool access and authority before continuing.</p>
+        <p className="mx-auto mt-7 max-w-[850px] text-sm leading-7 text-[#4E607A]">Spine Network (being built) is designed to carry context and saved progress between AI tools that work together. Each tool checks who you are, what it can reach and what it's allowed to do before carrying on.</p>
         <div className="mt-5 flex flex-wrap justify-center gap-x-7 gap-y-3">
           <Link href="/platform/how-it-works" className="innovtech-text-link">See the underlying workflow <ArrowRight size={18} aria-hidden /></Link>
           <Link href="/host-connected-environment" className="innovtech-text-link">Explore host connections and continuity <ArrowRight size={18} aria-hidden /></Link>
@@ -80,7 +79,7 @@ export function SpineWorkspaceDetails() {
       </section>
 
       <WorkspaceSolutions />
-      <WorkspaceSubscriptionValue accountActions={<WorkspaceAuthActions />} />
+      <WorkspaceSubscriptionValue />
     </div>
   );
 }

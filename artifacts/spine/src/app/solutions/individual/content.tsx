@@ -19,7 +19,7 @@ export function IndividualContent() {
         },
         {
           before: "You had an important conversation last Thursday about a client issue. What was the context? Scroll through Slack, email, and Notion for 15 minutes.",
-          after: "Ask the AI: 'What did I discuss about the Acme issue last week?' It pulls up the full context in 5 seconds.",
+          after: "Ask about an earlier customer issue and review related notes and messages the system is allowed to show.",
         },
         {
           before: "Writing a client email. You need the latest project status, the billing detail, and what support said. Three tabs, ten minutes of copy-pasting.",
@@ -29,7 +29,7 @@ export function IndividualContent() {
       timeline={[
         { time: "8:00", title: "Morning Brief", desc: "Open SpineWorkspace. Your personal Signal Center shows 3 things that need attention: a deadline today, a follow-up from yesterday, and a client who responded overnight." },
         { time: "8:30", title: "Context recall", desc: "Yesterday's strategy discussion about the Q3 roadmap? Ask the AI. It pulls up your notes, the decisions made, and the follow-ups assigned to you." },
-        { time: "10:00", title: "Meeting prep", desc: "Client call in 30 minutes. One click generates a prep sheet: latest project status, recent emails, support tickets, and your notes from the last meeting." },
+        { time: "10:00", title: "Meeting prep", desc: "Review a prep sheet with available project updates, messages, support information and notes from the last meeting." },
         { time: "12:30", title: "Smart drafting", desc: "Need to update three stakeholders on different projects. AI drafts each email with context from the relevant tools. You review, tweak, and send." },
         { time: "3:00", title: "Task triage", desc: "Tasks from Jira, follow-ups from email, action items from meeting notes — all ranked by impact and deadline in one view." },
         { time: "5:00", title: "Tomorrow's setup", desc: "Check the Signal Center. Two items queued for tomorrow. Everything else handled. Close your laptop knowing nothing was forgotten." },
@@ -41,14 +41,8 @@ export function IndividualContent() {
         { title: "Two-minute morning briefing", desc: "AI filters the noise and gives you a focused summary of what changed overnight and what needs your attention first." },
       ]}
       governance="The AI cannot send, update, or change anything without your explicit approval. You're always in control."
-      connectors={["Gmail", "Outlook", "Slack", "Salesforce", "HubSpot", "Notion", "Asana", "Jira", "Google Calendar", "Zoom"]}
+      connectors={["Messages", "Customer records", "Project information", "Personal notes"]}
       metrics={["Response Time", "Task Completion", "Meeting Preparation", "Context-Switching Reduction"]}
-      outcomes={[
-        { stat: "2 hrs", label: "Saved Weekly" },
-        { stat: "81%", label: "Less Context Loss" },
-        { stat: "2 min", label: "Morning Brief" },
-        { stat: "5 sec", label: "Context Recall" },
-      ]}
     />
   );
 }

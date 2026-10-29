@@ -14,7 +14,7 @@ export function RevOpsContent() {
       accentColor="rgba(139,92,246,0.5)"
       beforeAfter={[
         {
-          before: "Monday standup: Sales says pipeline is $2.1M. Finance says $1.7M. Both are pulling from different systems. Who's right?",
+          before: "Sales and Finance review pipeline values from separate systems and need to understand why they differ.",
           after: "One pipeline number, traceable to source records. When someone asks 'where did this come from?', you can show them.",
         },
         {
@@ -22,12 +22,12 @@ export function RevOpsContent() {
           after: "Every deal carries its full context — what was promised, what was negotiated, and the evidence trail — automatically.",
         },
         {
-          before: "Forecast accuracy is 60%. You spend half your week cleaning data and chasing reps for updates.",
-          after: "AI flags stale records, missing fields, and duplicate entries for batch review. Forecast accuracy improves because the data is clean.",
+          before: "People spend time checking stale records, missing fields and duplicates before a forecast review.",
+          after: "Review stale records, missing information and duplicates with their sources before deciding what to update.",
         },
         {
           before: "You discover a billing discrepancy during QBR prep. Now it's a fire drill instead of a review.",
-          after: "Quote-to-cash mismatches surface as signals in real time. You fix them Tuesday, not during Thursday's QBR.",
+          after: "Bring quote, order and billing records together so a person can review any mismatch.",
         },
       ]}
       signals={[
@@ -38,20 +38,14 @@ export function RevOpsContent() {
         { label: "Handoffs carry full context", detail: "When a deal moves between teams, the full story travels with it. No more 'I didn't know that' moments." },
       ]}
       capabilities={[
-        { title: "See bottlenecks before they cost you", desc: "Quote-to-cash velocity tracked in real time. Know exactly where deals stall and why." },
+        { title: "Review handoff gaps", desc: "Compare sales, finance and delivery records to see where a handoff needs attention." },
         { title: "Clean data without manual audits", desc: "Duplicates, stale records, and missing fields flagged automatically. Review and approve fixes in batches." },
         { title: "Forecasts you can trace back to source", desc: "Every number links to actual records. When the board asks where it came from, you can show them." },
         { title: "Handoffs that don't drop context", desc: "When a deal moves from sales to CS to finance, the full context travels with it." },
       ]}
       governance="You define the rules — AI enforces them and suggests improvements. Every change is logged for audit."
-      connectors={["Salesforce", "HubSpot", "Stripe", "QuickBooks", "Zendesk", "Asana", "Monday.com", "Slack"]}
+      connectors={["Customer records", "Pipeline information", "Billing records", "Team handoffs"]}
       metrics={["Cash Conversion Cycle", "Pipeline Coverage", "Forecast Accuracy", "Collection Efficiency"]}
-      outcomes={[
-        { stat: "8%", label: "Better Forecast" },
-        { stat: "4%", label: "Lower Over-Hire" },
-        { stat: "70%", label: "Fewer Duplicates" },
-        { stat: "+20%", label: "Forecast Accuracy" },
-      ]}
     />
   );
 }
