@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Spine InnovTech"
+description = "The existing Spine InnovTech corporate and product website, including product information, solutions, pricing, insights, and workspace access."
+version = "1.0.0"
+id = "artifacts/spine"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20580
+
+[services.development]
+run = "pnpm --filter @workspace/spine run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/spine", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/spine/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20580"
+BASE_PATH = "/"

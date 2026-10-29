@@ -1,0 +1,1 @@
+- [Browser verification](browser-verification.md) — fallback for unavailable testing helper and Nix Chromium shared-library issues.

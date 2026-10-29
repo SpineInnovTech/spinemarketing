@@ -1,44 +1,52 @@
-# [Project name]
+# Spine InnovTech
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Corporate marketing site for Spine InnovTech and its governed business-context platform. Preserve the imported site's copy, visual design, routes, and product-site boundaries.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- Start the managed workflow `artifacts/spine: web` to run the website. Its port and base path are supplied by Replit.
 - `pnpm run typecheck` — full typecheck across all packages
-- `pnpm run build` — typecheck + build all packages
+- `pnpm --filter @workspace/spine run typecheck` — frontend typecheck
+- `pnpm --filter @workspace/spine test` — browser regression checks against the running workflow; uses system Chromium (or `CHROMIUM_PATH`)
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
 - `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- The imported marketing site does not require a database or authentication backend. The shared API/database packages are workspace scaffolding, not a replacement for the existing product.
 
 ## Stack
 
 - pnpm workspaces, Node.js 24, TypeScript 5.9
-- API: Express 5
-- DB: PostgreSQL + Drizzle ORM
-- Validation: Zod (`zod/v4`), `drizzle-zod`
-- API codegen: Orval (from OpenAPI spec)
-- Build: esbuild (CJS bundle)
+- Website: React + Vite, Tailwind CSS v4
+- Shared scaffolding: Express, PostgreSQL/Drizzle, Orval
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+- `artifacts/spine/` — migrated website
+- `.migration-backup/` — original imported source, retained as reference
+- `artifacts/api-server/`, `lib/` — shared workspace scaffolding
 
 ## Architecture decisions
 
-_Populate as you build — non-obvious choices a reader couldn't infer from the code (3-5 bullets)._
+- This is a corporate marketing website, not the live SpineWorkspace product. Keep sign-in and commercial flows linked to their existing product/auth domains.
+- Port existing components rather than redesigning or rewriting content.
+- Never include private CMS read tokens in client bundles. Preserve the original local article fallback when CMS configuration is absent.
+- Existing source-host deployment scripts are reference material only; use Replit's publishing flow for this workspace. Publishing or changing production requires explicit human approval.
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Corporate and product information, solutions by role and industry, insights/articles, company resources, contact inquiries, and links to the separate SpineWorkspace product.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+Only port the existing app during the migration; do not build additional mobile, slides, or video artifacts as part of it.
 
 ## Gotchas
 
-_Populate as you build — sharp edges, "always run X before Y" rules._
+- Do not run a root-level `pnpm dev`; start the artifact's managed workflow.
+- Original contact behavior prepares an email draft if no contact service is configured. Do not claim a message was sent in that state.
+- The original import's brand is **Spine InnovTech** and product is **SpineWorkspace**.
+- Optional public settings: `VITE_CONTACT_FORM_ACTION` for external contact delivery; `VITE_SANITY_PROJECT_ID`, `VITE_SANITY_DATASET`, `VITE_SANITY_API_VERSION` for public CMS reads; `VITE_SITE_URL` for a canonical origin override. The unconfigured CMS retains original built-in articles.
+- Vite renders page-specific metadata in the browser. Social crawlers that do not execute JavaScript see the shared HTML metadata, unlike the original static Next export.
+- Production product-boundary redirects run in the browser on static hosting; Vite preview also returns the original HTTP redirect statuses. Development preserves the original `next dev` preview screens.
 
 ## Pointers
 

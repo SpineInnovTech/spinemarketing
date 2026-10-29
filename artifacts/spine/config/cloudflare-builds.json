@@ -1,0 +1,29 @@
+{
+  "note": "Repository-side documented settings for Cloudflare Workers Builds. Cloudflare dashboard owns the actual Git integration, secrets, and build triggers.",
+  "worker": "spineinnovtech-marketing",
+  "account": "3b815e3cd31a7ce892c2c65ea8873387",
+  "repository": "SpineInnovTech/spinemarketing",
+  "productionBranch": "main",
+  "rootDirectory": ".",
+  "buildCommand": "npm run build:cloudflare",
+  "deployCommand": "npm run deploy:cloudflare",
+  "previewBuilds": "disabled until production validated; if enabled later use separate dev worker, never a production custom domain",
+  "buildVariables": {
+    "NEXT_PUBLIC_SITE_URL": "https://spineinnovtech.com",
+    "CONTENT_PROVIDER": "sanity",
+    "SANITY_DATASET": "production",
+    "NODE_VERSION": "22"
+  },
+  "buildSecrets": [
+    "SANITY_PROJECT_ID",
+    "SANITY_API_READ_TOKEN (if dataset private)"
+  ],
+  "runtimeWorkerEnvironment": "prod",
+  "managedAuthentication": "Cloudflare Workers Builds generates an API token upon Git connection; do not store expiring Wrangler OAuth tokens or CircleCI credentials",
+  "productionSmokeTest": "Worker's live corporate homepage must contain 'Building the intelligence behind' and 'Spine InnovTech'",
+  "releaseTrigger": {
+    "kind": "manual-redeploy-request",
+    "requestedOn": "2026-10-09",
+    "note": "Trigger production Cloudflare Workers Builds through the GitHub main-branch push. No DNS or worker-name changes."
+  }
+}
