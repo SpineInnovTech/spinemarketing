@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge"
 
 export type LeadIntent =
   | "contact"
+  | "integration"
   | "technology"
   | "partnership"
   | "trust"
@@ -20,6 +21,7 @@ const MAIL = "connect@spineworkspace.com"
 
 const INTENT_LABELS: Record<LeadIntent, string> = {
   contact: "General inquiry",
+  integration: "Integration services",
   technology: "Technology & architecture",
   partnership: "Partnership",
   trust: "Trust & governance",

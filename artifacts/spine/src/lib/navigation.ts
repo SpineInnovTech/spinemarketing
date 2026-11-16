@@ -212,7 +212,7 @@ export const footerColumns: FooterColumn[] = [
 // the PR body) rather than linking to a non-existent or placeholder page.
 export const footerLegalLinks: { name: string; href: string }[] = [
   { name: "Privacy notice", href: "/privacy" },
-  { name: "Website terms", href: "/terms" },
+  { name: "Terms & Conditions", href: "/terms" },
 ];
 
 // Bottom-bar utility links — not part of the master's footer groups. The Site

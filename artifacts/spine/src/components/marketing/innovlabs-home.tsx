@@ -151,6 +151,59 @@ export function InnovLabsHome() {
         </div>
       </section>
 
+      <section
+        id="integration-services"
+        aria-labelledby="home-integration-services-title"
+        className="border-b border-[#D6E8F8] bg-[#F8FBFF] px-5 py-16 sm:px-8 sm:py-20"
+      >
+        <div className={container}>
+          <div className="grid gap-8 lg:grid-cols-[.9fr_1.1fr] lg:items-end lg:gap-14">
+            <div>
+              <p className="inline-flex items-center gap-2 rounded-full border border-[#CBE5FA] bg-white px-3 py-0.5 text-[11px] font-semibold uppercase tracking-[.2em] text-[#006FE8]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" aria-hidden />
+                Integration services
+              </p>
+              <h2
+                id="home-integration-services-title"
+                className={heading + " mt-5"}
+              >
+                Keep working in the tools you know.
+              </h2>
+              <p className={body + " mt-4"}>
+                Spine InnovTech offers paid integration work around one defined
+                workflow. The service can stand on its own; adopting SpineWorkspace
+                is optional.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link href="/integration-services" className={primaryButton}>
+                  Explore integration services <ArrowRight className="h-4 w-4" aria-hidden />
+                </Link>
+                <Link href="/contact?topic=integration" className={secondaryButton}>
+                  Discuss an integration
+                </Link>
+              </div>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-3">
+              {[
+                ["Diagnose", "Find where a handoff or record stops working."],
+                ["Connect", "Define and test one workflow across your tools."],
+                ["Support", "Agree ongoing help for the integrations we deliver."],
+              ].map(([title, description]) => (
+                <article
+                  key={title}
+                  className="rounded-2xl border border-[#D6E8F8] bg-white p-5"
+                >
+                  <h3 className="font-semibold text-[#082B5E]">{title}</h3>
+                  <p className="mt-2 text-sm leading-[1.7] text-[#4E607A]">
+                    {description}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* PART 2 — ONE WORKFLOW, SHOWN END TO END */}
       <section id="workflow" aria-labelledby="home-workflow-title" className="scroll-mt-24 bg-white py-16 sm:py-20">
         <div className={container}>

@@ -62,6 +62,7 @@ const contactFAQs = [
 
 const VALID_INTENTS: LeadIntent[] = [
   "contact",
+  "integration",
   "technology",
   "partnership",
   "trust",

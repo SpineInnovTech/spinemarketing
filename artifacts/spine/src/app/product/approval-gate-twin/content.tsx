@@ -43,9 +43,9 @@ const governanceFeatures = [
 ];
 
 const approvalTiers = [
-  { tier: "Tier 1", who: "CSM", what: "Routine updates, standard emails", impact: "< $1K impact" },
-  { tier: "Tier 2", who: "Manager", what: "Escalations, contract changes", impact: "$1K – $10K impact" },
-  { tier: "Tier 3", who: "VP / Executive", what: "Strategic actions, pricing changes", impact: "> $10K impact" },
+  { tier: "Tier 1", who: "CSM", what: "Routine updates, standard emails", impact: "Routine" },
+  { tier: "Tier 2", who: "Manager", what: "Escalations, contract changes", impact: "Significant" },
+  { tier: "Tier 3", who: "VP / Executive", what: "Strategic actions, pricing changes", impact: "Strategic" },
 ];
 
 const safetyMechanisms = [

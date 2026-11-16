@@ -38,13 +38,14 @@ const names: Record<string, string> = {
   "/portfolio": "Portfolio & demonstrations",
   "/developers": "For developers",
   "/integrations": "Connected capabilities & integrations",
+  "/integration-services": "Integration Services",
   "/platform/integrations": "Integration architecture",
   "/platform/infrastructure": "Infrastructure architecture",
   "/security": "Trust & security",
   "/platform/security": "Technical security architecture",
   "/product/security": "Product security & approval controls",
   "/privacy": "Privacy Policy",
-  "/terms": "Website terms",
+  "/terms": "Terms & Conditions",
   "/pricing": "Product evaluation & pricing inquiries",
   "/site-map": "All website pages",
 };
@@ -87,6 +88,7 @@ function category(path: string) {
       "/company",
       "/about",
       "/contact",
+      "/integration-services",
       "/pricing",
       "/site-map",
     ].includes(path)

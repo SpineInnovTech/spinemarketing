@@ -360,7 +360,7 @@ function OpsViewVisual() {
               Operating Dashboard
             </div>
             <div className="text-[12px] font-medium text-muted-foreground">
-              Illustrative view &middot; Connected sources
+              Illustrative sample &middot; Not live business data
             </div>
           </div>
           <div className="flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5">
@@ -369,16 +369,16 @@ function OpsViewVisual() {
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-500" />
             </span>
             <span className="text-[11px] font-semibold text-emerald-700">
-              Live
+              Example
             </span>
           </div>
         </div>
         <div className="mt-5 grid grid-cols-2 gap-3">
           {[
-            { label: "MRR", value: "$184K", color: "text-emerald-600" },
-            { label: "Pipeline", value: "$2.1M", color: "text-primary" },
-            { label: "Churn Risk", value: "3.2%", color: "text-amber-600" },
-            { label: "NPS", value: "71", color: "text-primary" },
+            { label: "Revenue", value: "For review", color: "text-emerald-600" },
+            { label: "Pipeline", value: "Records linked", color: "text-primary" },
+            { label: "Account health", value: "Needs attention", color: "text-amber-600" },
+            { label: "Customer feedback", value: "Available context", color: "text-primary" },
           ].map((s) => (
             <div key={s.label} className="rounded-xl bg-muted p-3 text-center">
               <div
@@ -450,17 +450,17 @@ const opsApprovalItems = [
     type: "action",
   },
   {
-    title: "Match revenue: Stripe vs Salesforce",
+    title: "Compare payment and customer records",
     status: "Awaiting approval",
     type: "action",
   },
   {
-    title: "Pipeline forecast updated for Q3",
-    status: "Auto-approved",
+    title: "Pipeline forecast needs review",
+    status: "For review",
     type: "update",
   },
   {
-    title: "Support costs exceeded threshold ($18K)",
+    title: "A support cost needs review",
     status: "Flagged",
     type: "alert",
   },
@@ -470,7 +470,7 @@ const opsApprovalItems = [
     type: "action",
   },
   {
-    title: "Cash flow risk: 2 invoices overdue >30d",
+    title: "An overdue invoice needs attention",
     status: "Flagged",
     type: "alert",
   },
