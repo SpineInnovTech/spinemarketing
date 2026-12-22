@@ -65,9 +65,7 @@
     "wrangler": "^4.147.0"
   },
   "overrides": {
-    "@vercel/frameworks": {
-      "js-yaml": "3.15.3"
-    },
+    "js-yaml@3": "3.15.3",
     "@firebase/firestore": {
       "@grpc/grpc-js": "1.13.7"
     },
