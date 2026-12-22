@@ -239,9 +239,9 @@ export function WorkbenchDashboardShowcase() {
           {/* Window Header */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D6E8F8] bg-[#F0F8FF] px-4 py-2.5 text-xs sm:px-5">
             <div className="flex items-center gap-2">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#FF5F56]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#FFBD2E]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#27C93F]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-[#CBD5E1]" aria-hidden />
+              <span className="h-2.5 w-2.5 rounded-full bg-[#93C5FD]" aria-hidden />
+              <span className="h-2.5 w-2.5 rounded-full bg-[#006FE8]" aria-hidden />
               <span className="ml-2 font-mono text-[11px] font-semibold text-[#355579]">
                 {view.route}
               </span>
@@ -321,7 +321,7 @@ export function WorkbenchDashboardShowcase() {
           </div>
 
           <div className="mt-3.5 flex items-start gap-2 border-t border-[#E6F2FC] pt-3 text-xs text-[#355579]">
-            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#208050]" aria-hidden />
+            <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#006FE8]" aria-hidden />
             <span>{view.governanceNote}</span>
           </div>
         </MagicCard>

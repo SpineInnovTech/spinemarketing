@@ -63,6 +63,9 @@ const contactFAQs = [
 
 const VALID_INTENTS: LeadIntent[] = [
   "contact",
+  "demo",
+  "workflow-review",
+  "pricing",
   "technology",
   "partnership",
   "trust",

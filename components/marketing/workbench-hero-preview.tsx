@@ -19,6 +19,7 @@ import {
   Users,
 } from "lucide-react";
 import { BorderBeam } from "@/components/ui/border-beam";
+import { PUBLIC_WORKBENCH_DOMAIN_COUNT } from "@/lib/workbench-public-domains";
 
 const storyScenes = [
   {
@@ -66,6 +67,7 @@ export function WorkbenchHeroPreview() {
 
   return (
     <div
+      role="group"
       aria-label="How SpineWorkspace fits together"
       className="relative overflow-hidden rounded-2xl border border-[#BBDDF8] bg-white shadow-[0_20px_60px_rgba(0,111,232,0.10)]"
     >
@@ -73,15 +75,14 @@ export function WorkbenchHeroPreview() {
 
       {/* Top Storyboard Navigation Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#D6E8F8] bg-[#F0F8FF] px-3.5 py-2.5 sm:px-4">
-        <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Hero visual storyboard scenes">
+        <div className="flex flex-wrap gap-1.5" role="group" aria-label="Storyboard scenes">
           {storyScenes.map(({ id, step, label }, idx) => {
             const isActive = idx === activeIndex;
             return (
               <button
                 key={id}
                 type="button"
-                role="tab"
-                aria-selected={isActive}
+                aria-pressed={isActive}
                 onClick={() => setActiveIndex(idx)}
                 className={`inline-flex min-h-9 items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006FE8] ${
                   isActive
@@ -176,11 +177,11 @@ export function WorkbenchHeroPreview() {
                       2. Unified Entity Context · Spine Fabric
                     </p>
                     <h3 className="mt-0.5 text-sm font-bold text-[#082B5E]">
-                      Anchor Entity: Acme Corporation
+                      Anchor Entity: Northstar Labs
                     </h3>
                   </div>
                   <span className="rounded-full border border-[#BBDDF8] bg-[#EBF7FF] px-2.5 py-0.5 font-mono text-[10px] font-semibold text-[#006FE8]">
-                    spine.account:acme
+                    spine.account:northstar-labs
                   </span>
                 </div>
 
@@ -191,7 +192,7 @@ export function WorkbenchHeroPreview() {
                       <span>COMMERCIAL RECORD</span>
                       <span className="rounded bg-white px-1.5 py-0.5 font-mono">Negotiation</span>
                     </div>
-                    <p className="mt-1 text-xs font-bold text-[#082B5E]">Acme Renewal Contract</p>
+                    <p className="mt-1 text-xs font-bold text-[#082B5E]">Northstar Labs Renewal Contract</p>
                     <p className="mt-0.5 text-[11px] text-[#4E607A]">
                       Linked to Clause 14.2 &amp; Expansion License
                     </p>
@@ -236,7 +237,7 @@ export function WorkbenchHeroPreview() {
                     Operational Dashboards
                   </span>
                   <span className="font-mono text-[10px] font-semibold text-[#577592]">
-                    13 Domains
+                    {PUBLIC_WORKBENCH_DOMAIN_COUNT} Domains
                   </span>
                 </div>
                 <h3 className="mt-3 text-sm font-bold text-[#082B5E]">

@@ -115,7 +115,7 @@ export function TwinReviewPanel() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5 shadow-[0_1px_2px_rgba(3,45,96,0.04)]">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Spine Twin</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">Truth and context</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">Truth and context</p>
       <ul className="mt-3 space-y-2 text-[14px] text-[#33465B]">
         <li>Records: the permitted facts about the current goal and work</li>
         <li>Context: relevant signals, evidence and earlier decisions</li>
@@ -135,7 +135,7 @@ export function SharedWorkPanel() {
     <div className="relative pb-2">
       <div className="relative z-0 ml-6 rounded-2xl border border-[#D9E4EF] bg-white p-5 shadow-[0_8px_24px_rgba(3,45,96,0.06)] sm:ml-10">
         <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Workbench</p>
-        <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">You</h2>
+        <p className="mt-2 text-[18px] font-semibold text-[#032D60]">You</p>
         <p className="mt-2 text-[14px] leading-[1.55] text-[#33465B]">Northstar Labs renewal. The goal is the renewal decision, with the records and the evidence already in the tools this team uses.</p>
       </div>
       <div className="relative z-20 -mt-5 mr-4 rounded-2xl border border-[#D9E4EF] bg-[#EAF5FC] p-5 shadow-[0_18px_40px_rgba(1,118,211,0.16)] sm:mr-8">
@@ -154,7 +154,7 @@ export function RecordsPanel() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Business Context</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">Records, evidence, where it came from</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">Records, evidence, where it came from</p>
       <dl className="mt-4 space-y-3 text-[14px]">
         <div>
           <dt className="font-semibold text-[#032D60]">Truth</dt>
@@ -186,7 +186,7 @@ export function RoleViewPanel() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">One Work</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">Customer onboarding</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">Customer onboarding</p>
       <p className="mt-1 text-[13px] font-semibold text-[#0176D3]">Awaiting review</p>
       <ul className="mt-4 space-y-2">
         {views.map(([role, view]) => (
@@ -205,7 +205,7 @@ export function GovernancePanel() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Authority</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">Pending review</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">Pending review</p>
       <p className="mt-2 text-[14px] leading-[1.55] text-[#33465B]">A proposal stays a proposal until a person who is allowed to decide accepts it.</p>
       <ul className="mt-4 space-y-2 text-[14px] text-[#33465B]">
         <li className="rounded-lg bg-[#F3F6F9] px-3 py-2"><span className="font-semibold text-[#032D60]">Personal memory</span> stays with the person</li>
@@ -220,7 +220,7 @@ export function ReviewSurface() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-white p-5">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Review surface</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">A person decides</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">A person decides</p>
       <dl className="mt-4 space-y-3 text-[14px]">
         <div>
           <dt className="font-semibold text-[#032D60]">Proposal</dt>
@@ -243,7 +243,7 @@ export function CheckpointPanel() {
   return (
     <div className="rounded-2xl border border-[#D9E4EF] bg-[#F3F6F9] p-5">
       <p className="text-[12px] font-bold uppercase tracking-[0.08em] text-[#526479]">Resumed Work</p>
-      <h2 className="mt-2 text-[18px] font-semibold text-[#032D60]">Same objective, later session</h2>
+      <p className="mt-2 text-[18px] font-semibold text-[#032D60]">Same objective, later session</p>
       <ul className="mt-4 space-y-2 text-[14px] text-[#33465B]">
         <li>Personal memory stays with the person</li>
         <li>Session memory stays with that sitting</li>
@@ -259,7 +259,7 @@ export function AppCluster() {
     <div>
       <div className="relative mx-auto hidden h-[440px] max-w-[560px] lg:block">
         <div className="absolute left-1/2 top-1/2 z-10 w-[220px] -translate-x-1/2 -translate-y-1/2 rounded-2xl border border-[#D9E4EF] bg-[#032D60] px-4 py-5 text-center text-white shadow-[0_8px_24px_rgba(3,45,96,0.12)]">
-          <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#00A2DF]">Truth and context</p>
+          <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#38BDF8]">Truth and context</p>
           <p className="mt-1 text-[16px] font-semibold">SpineWorkspace</p>
         </div>
         {CLUSTER.map((logo, index) => (

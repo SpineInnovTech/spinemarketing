@@ -24,7 +24,9 @@ import {
   Maximize2,
   X,
 } from "lucide-react";
-import { SHARED_WORKBENCH_SHELL, WORKBENCH_SOURCE_DOMAINS } from "@/lib/workbench-source-views";
+import { SHARED_WORKBENCH_SHELL } from "@/lib/workbench-source-views";
+// Only public, customer-facing operational domains (shared with the site's counts).
+import { PUBLIC_WORKBENCH_DOMAINS } from "@/lib/workbench-public-domains";
 import { getWorkbenchCaptureReview } from "@/lib/workbench-capture-review";
 import {
   getDomainScreenshotNarrative,
@@ -41,16 +43,6 @@ const linkedTabs = new Map<string, ExplorerTab>([
   ["#workbench-customer-journey", "journey"],
   ["#workbench-recording", "recording"],
 ]);
-
-// Only expose public, customer-facing operational domains with verified visual runtime captures
-const PUBLIC_WORKBENCH_DOMAINS = WORKBENCH_SOURCE_DOMAINS.filter(
-  (item) =>
-    item.audience !== "internal" &&
-    item.id !== "brandstore" &&
-    item.id !== "ops" &&
-    item.id !== "founder" &&
-    item.id !== "product"
-);
 
 const DOMAIN_TO_SOLUTION_PATH: Record<string, string> = {
   // Canonical workbench domain IDs
@@ -483,13 +475,13 @@ export function WorkbenchViewExplorer({
                 <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
                   {/* BENTO CELL 1: Hero Authentic Workbench Screenshot (Spans 2 cols on lg) */}
                   <div className="relative flex flex-col overflow-hidden rounded-2xl border border-[#CBE5FA] bg-white shadow-[0_18px_55px_rgba(0,111,232,.08)] lg:col-span-2">
-                    <BorderBeam size={280} duration={14} colorFrom="#006FE8" colorTo="#208050" />
+                    <BorderBeam size={280} duration={14} colorFrom="#006FE8" colorTo="#38BDF8" />
                     {/* Workbench Capture Window Header */}
                     <div className="flex flex-wrap items-center justify-between border-b border-[#D6E8F8] bg-[#F0F8FF] px-4 py-2.5 text-xs sm:px-5 sm:py-3">
                       <div className="flex items-center gap-2">
-                        <span className="h-3 w-3 rounded-full bg-[#FF5F56]" />
-                        <span className="h-3 w-3 rounded-full bg-[#FFBD2E]" />
-                        <span className="h-3 w-3 rounded-full bg-[#27C93F]" />
+                        <span className="h-3 w-3 rounded-full bg-[#CBD5E1]" aria-hidden />
+                        <span className="h-3 w-3 rounded-full bg-[#93C5FD]" aria-hidden />
+                        <span className="h-3 w-3 rounded-full bg-[#006FE8]" aria-hidden />
                         <span className="ml-3 break-all font-mono text-[11px] font-semibold text-[#5A7391]">
                           {currentScreenshot.route}
                         </span>
@@ -538,7 +530,7 @@ export function WorkbenchViewExplorer({
                           Click image to expand
                         </span>
                         <div className="flex items-center gap-1.5">
-                          <ShieldCheck className="h-4 w-4 text-[#208050]" />
+                          <ShieldCheck className="h-4 w-4 text-[#006FE8]" />
                           <span>Captured UI</span>
                         </div>
                       </div>
@@ -622,13 +614,13 @@ export function WorkbenchViewExplorer({
                   </MagicCard>
 
                   {/* BENTO CELL 5: Why it matters */}
-                  <MagicCard className="flex flex-col justify-between rounded-2xl border border-[#CBE5FA] bg-white p-5 shadow-sm transition-all hover:border-[#006FE8] hover:shadow-md" gradientColor="rgba(32, 128, 80, 0.08)">
+                  <MagicCard className="flex flex-col justify-between rounded-2xl border border-[#CBE5FA] bg-white p-5 shadow-sm transition-all hover:border-[#006FE8] hover:shadow-md" gradientColor="rgba(0, 111, 232, 0.08)">
                     <div>
                       <div className="flex items-center justify-between">
-                        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EBF7FF] text-xs font-bold text-[#208050]">
+                        <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EBF7FF] text-xs font-bold text-[#006FE8]">
                           04
                         </span>
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-[#208050]">
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-[#006FE8]">
                           Approvals
                         </span>
                       </div>
@@ -639,7 +631,7 @@ export function WorkbenchViewExplorer({
                         {narrative.valueNarrative.whyItMatters}
                       </p>
                     </div>
-                    <div className="mt-4 flex items-center gap-1.5 border-t border-[#E6F2FC] pt-3 text-[11px] font-semibold text-[#208050]">
+                    <div className="mt-4 flex items-center gap-1.5 border-t border-[#E6F2FC] pt-3 text-[11px] font-semibold text-[#006FE8]">
                       <ShieldCheck className="h-3.5 w-3.5" />
                       <span>Auditable Decision Continuity</span>
                     </div>
@@ -712,9 +704,9 @@ export function WorkbenchViewExplorer({
                     >
                       <div className="flex shrink-0 flex-wrap items-center justify-between gap-3 border-b border-[#D6E8F8] bg-[#F0F8FF] px-5 py-3 text-xs">
                         <div className="flex min-w-0 items-center gap-2">
-                          <span className="h-3 w-3 rounded-full bg-[#FF5F56]" />
-                          <span className="h-3 w-3 rounded-full bg-[#FFBD2E]" />
-                          <span className="h-3 w-3 rounded-full bg-[#27C93F]" />
+                          <span className="h-3 w-3 rounded-full bg-[#CBD5E1]" aria-hidden />
+                          <span className="h-3 w-3 rounded-full bg-[#93C5FD]" aria-hidden />
+                          <span className="h-3 w-3 rounded-full bg-[#006FE8]" aria-hidden />
                           <span className="ml-3 break-all font-mono text-xs font-semibold text-[#5A7391]">
                             {currentScreenshot.route}
                           </span>

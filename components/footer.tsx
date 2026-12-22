@@ -16,10 +16,7 @@ export function Footer() {
               className="inline-flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9BCAFF]"
             >
               <span className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 p-2">
-                <SpineLogo
-                  className="h-7 w-7 text-[#103366]"
-                  variant="on-dark"
-                />
+                <SpineLogo className="h-7 w-7" variant="on-dark" />
               </span>
               <span className="text-[21px] font-semibold tracking-[-.055em] text-white">
                 Spine <span className="text-[#9BCAFF]">InnovTech</span>
@@ -77,8 +74,11 @@ export function Footer() {
           Context continues with the work.
         </p>
         <div className="flex flex-wrap items-center justify-between gap-4 py-7">
-          <p className="text-[12px] text-[#CBD9EB]">
-            © 2026 {COMPANY_NAME}. All rights reserved.
+          {/* The year comes from the build. Some pages render the footer in the
+              browser too; suppressHydrationWarning keeps the built year if the
+              visitor's clock is already in a later year. */}
+          <p className="text-[12px] text-[#CBD9EB]" suppressHydrationWarning>
+            © {new Date().getFullYear()} {COMPANY_NAME}. All rights reserved.
           </p>
           {(footerLegalLinks.length > 0 || footerUtilityLinks.length > 0) && (
             <ul className="flex flex-wrap items-center gap-x-6 gap-y-2">

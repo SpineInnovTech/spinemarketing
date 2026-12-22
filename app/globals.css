@@ -1881,8 +1881,11 @@ html[data-theme="dark"] .arvio-badge {
   font-size: 12px;
   line-height: 1.8;
 }
-.innovtech-product > *,
-.innovtech-renewal {
+/* Unlayered, so it beats Tailwind utilities: leave children that are
+   positioned on purpose (`absolute`, `fixed`, e.g. the /product hero glow)
+   alone, or they take a grid cell and push the copy aside. */
+.innovtech-product > :not(.absolute):not(.fixed),
+.innovtech-renewal:not(.absolute):not(.fixed) {
   position: relative;
 }
 @media (max-width: 760px) {

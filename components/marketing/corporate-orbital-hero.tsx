@@ -11,9 +11,10 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
   return (
     <div
       className={`relative w-full rounded-3xl border border-[#D8E5F0] bg-white p-5 md:p-8 lg:p-10 shadow-2xl overflow-hidden isolation-auto ${className}`}
-      aria-label="How work moves through Spine InnovTech"
+      role="img"
+      aria-label="Illustrative example of how work moves through Spine InnovTech: information from your apps, tools and AI apps comes into Spine Fabric; a person and the Spine Twin review it together in a shared Workbench; and only a human-approved change goes back to your tools, through controlled execution that is approved and traceable."
     >
-      <BorderBeam size={280} duration={16} colorFrom="#0070DC" colorTo="#1685F4" />
+      <BorderBeam size={280} duration={16} colorFrom="#006FE8" colorTo="#38BDF8" />
 
       {/* Ambient Radial Waves */}
       <div
@@ -32,7 +33,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
           <p className="max-w-[640px] text-sm font-semibold text-[#002B64] tracking-[-0.01em] leading-snug">
             How work moves: connected context, human approval, continuity.
           </p>
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E9D5FF] bg-[#F3E8FF] px-3 py-1 text-[11px] font-semibold text-[#7C3AED]">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-[#CCE3F5] bg-white px-3 py-1 text-[11px] font-semibold text-[#006FE8]">
             Illustrative example
           </span>
         </div>
@@ -89,7 +90,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
           {/* Flow Connector: Left Ingress into Spine Fabric */}
           <div className="flex flex-col items-center justify-center px-1 z-10 shrink-0">
             <div className="w-4 sm:w-6 h-0.5 bg-gradient-to-r from-[#1685F4] to-[#0070DC] relative">
-              <span className="absolute -top-1 right-0 w-2 h-2 rounded-full bg-[#0070DC] animate-ping" />
+              <span className="absolute -top-1 right-0 w-2 h-2 rounded-full bg-[#0070DC] motion-safe:animate-ping" />
             </div>
             <span className="text-[8px] font-mono font-bold text-[#1685F4] mt-1">Bring in</span>
           </div>
@@ -108,8 +109,8 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
               <span className="text-[8px] font-bold text-[#002B64] block">Account record</span>
               <span className="text-[7.5px] text-[#5E728B] leading-tight block">Links and history</span>
             </div>
-            <div className="bg-[#E8F9F0] rounded-lg p-1.5 border border-[#12B76A]/40 shadow-2xs">
-              <span className="text-[8px] font-bold text-[#12B76A] block">Results</span>
+            <div className="bg-[#E8F9F0] rounded-lg p-1.5 border border-[#047857]/40 shadow-2xs">
+              <span className="text-[8px] font-bold text-[#047857] block">Results</span>
               <span className="text-[7.5px] text-[#002B64] leading-tight block">Tracked numbers</span>
             </div>
           </div>
@@ -138,7 +139,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
                 </div>
                 <span className="text-[8.5px] font-bold text-[#002B64]">Maya</span>
                 <span className="text-[7px] text-[#5E728B]">CS Lead (Human)</span>
-                <div className="mt-1 flex items-center gap-0.5 text-[7px] font-bold text-[#12B76A]">
+                <div className="mt-1 flex items-center gap-0.5 text-[7px] font-bold text-[#047857]">
                   <Check className="w-2.5 h-2.5" /> Approved
                 </div>
               </div>
@@ -158,9 +159,9 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
 
             {/* Context-assembled Work Item */}
             <div className="bg-[#F5FBFF] border border-[#D8ECFC] rounded-lg p-1.5">
-              <div className="flex items-center justify-between text-[7.5px] font-bold text-[#002B64] mb-0.5">
-                <span>Acme Renewal · \$120k</span>
-                <span className="text-[#12B76A]">ARR +15%</span>
+              <div className="flex flex-wrap items-center justify-between gap-x-1.5 text-[7.5px] font-bold text-[#002B64] mb-0.5">
+                <span>Northstar Labs renewal · $120k</span>
+                <span className="text-[#0055B8]">Awaiting review</span>
               </div>
               <p className="text-[7px] text-[#5E728B] leading-tight line-clamp-1">
                 Context assembled from Salesforce + Zendesk + Gmail
@@ -170,7 +171,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
             {/* Governed Action Verification */}
             <div className="flex items-center justify-between pt-1 border-t border-[#D8E5F0] text-[7.5px]">
               <div className="flex items-center gap-1 text-[#002B64] font-bold">
-                <ShieldCheck className="w-3 h-3 text-[#12B76A]" />
+                <ShieldCheck className="w-3 h-3 text-[#047857]" />
                 <span>Human-approved</span>
               </div>
               <span className="font-mono text-[#0070DC] font-bold">Full loop</span>
@@ -189,20 +190,20 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
           {/* 4. Right Egress Stack: Controlled execution — approved and traceable outcomes back to tools */}
           <div className="flex flex-col gap-2 z-20 shrink-0">
             {/* Sync to Salesforce */}
-            <div className="bg-[#E8F9F0] border border-[#12B76A]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
-              <span className="text-[7.5px] font-black text-[#12B76A]">UPDATE</span>
+            <div className="bg-[#E8F9F0] border border-[#047857]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
+              <span className="text-[7.5px] font-black text-[#047857]">UPDATE</span>
               <span className="text-[7.5px] font-bold text-[#002B64]">CRM Deal</span>
             </div>
 
             {/* Sync to Slack */}
-            <div className="bg-[#E8F9F0] border border-[#12B76A]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
-              <span className="text-[7.5px] font-black text-[#12B76A]">NOTIFY</span>
+            <div className="bg-[#E8F9F0] border border-[#047857]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
+              <span className="text-[7.5px] font-black text-[#047857]">NOTIFY</span>
               <span className="text-[7.5px] font-bold text-[#002B64]">Channel</span>
             </div>
 
             {/* Sync to Drive */}
-            <div className="bg-[#E8F9F0] border border-[#12B76A]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
-              <span className="text-[7.5px] font-black text-[#12B76A]">WRITE</span>
+            <div className="bg-[#E8F9F0] border border-[#047857]/40 rounded-2xl p-1.5 w-12 sm:w-13 h-12 sm:h-13 flex flex-col items-center justify-center shadow-md">
+              <span className="text-[7.5px] font-black text-[#047857]">WRITE</span>
               <span className="text-[7.5px] font-bold text-[#002B64]">Document</span>
             </div>
 
@@ -226,7 +227,7 @@ export function CorporateOrbitalHero({ className = "" }: CorporateOrbitalHeroPro
       {/* Bottom Summary Bar */}
       <div className="relative z-10 mt-6 pt-4 border-t border-[#D8E5F0]/70 flex flex-wrap items-center justify-between gap-3 text-xs">
         <div className="flex items-center gap-2 text-[#5E728B]">
-          <span className="inline-block w-2 h-2 rounded-full bg-[#12B76A]" />
+          <span className="inline-block w-2 h-2 rounded-full bg-[#047857]" />
           <span>One shared view of your information and what is connected</span>
         </div>
         <div className="flex items-center gap-4 text-[11px] font-medium text-[#0070DC]">

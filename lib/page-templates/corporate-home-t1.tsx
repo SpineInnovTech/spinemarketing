@@ -167,8 +167,8 @@ const secondaryButton =
   "inline-flex min-h-12 items-center gap-2 rounded-xl border border-[#CBE5FA] bg-white px-5 text-[14px] font-semibold text-[#082B5E] shadow-2xs hover:bg-[#F0F8FF] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]";
 const phaseTint: Record<string, string> = {
   Connect: "bg-[#EAF5FC] text-[#006FE8] border-[#CCE3F5]",
-  Prepare: "bg-[#F3E8FF] text-[#7C3AED] border-[#E9D5FF]",
-  Review: "bg-[#E8F9F0] text-[#059669] border-[#BBF0D2]",
+  Prepare: "bg-white text-[#032D60] border-[#C5D8EC]",
+  Review: "bg-[#E8F9F0] text-[#047857] border-[#BBF0D2]",
 };
 
 /** T1 — corporate homepage (Magic UI layout, path B locked hero copy). */
@@ -342,7 +342,7 @@ export function CorporateHomeT1() {
                   <span className="h-1.5 w-1.5 rounded-full bg-[#006FE8]" />
                   How it works
                 </p>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E9D5FF] bg-[#F3E8FF] px-3 py-0.5 text-[11px] font-semibold text-[#7C3AED]">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#CCE3F5] bg-white px-3 py-0.5 text-[11px] font-semibold text-[#006FE8]">
                   Illustrative example
                 </span>
               </div>

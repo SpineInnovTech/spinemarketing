@@ -161,7 +161,7 @@ Capture review: the October 15 phone component captures clip some text/controls 
 
 ## Complete native shell captures — October 15
 
-The public Canvas selector uses 12 full-frame captures of the application's
+The public Canvas selector originally used 12 full-frame captures of the application's
 unmodified IAAppShell, IASidebar, DepartmentProvider and UnifiedWorkbench
 components in a local QA composition. The actual application CSS and font
 classes are retained. The navy sidebar is rendered by IASidebar, including
@@ -199,18 +199,43 @@ not claimed. The original gallery and genuine recorded walkthrough remain.
 
 | Capture | Dimensions |
 | --- | --- |
-| [document](/images/workbench/native-shell/document-20261015.webp) | 1600×1100 |
+| [document](/images/workbench/native-shell/document-20261015.webp) (not shown publicly; see below) | 1600×1100 |
 | [database](/images/workbench/native-shell/database-20261015.webp) | 1600×1100 |
-| [graph](/images/workbench/native-shell/graph-20261015.webp) | 1600×1100 |
-| [blocks](/images/workbench/native-shell/blocks-20261015.webp) | 1600×1100 |
+| [graph](/images/workbench/native-shell/graph-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+| [blocks](/images/workbench/native-shell/blocks-20261015.webp) (not shown publicly; see below) | 1600×1100 |
 | [library](/images/workbench/native-shell/library-20261015.webp) | 1600×1100 |
 | [workbench](/images/workbench/native-shell/workbench-20261015.webp) | 1600×1100 |
-| [navigation-my-work](/images/workbench/native-shell/navigation-my-work-20261015.webp) | 1600×1100 |
-| [navigation-communications](/images/workbench/native-shell/navigation-communications-20261015.webp) | 1600×1100 |
-| [navigation-personal](/images/workbench/native-shell/navigation-personal-20261015.webp) | 1600×1100 |
-| [navigation-work](/images/workbench/native-shell/navigation-work-20261015.webp) | 1600×1680 |
-| [navigation-platform](/images/workbench/native-shell/navigation-platform-20261015.webp) | 1600×1100 |
-| [navigation-administration](/images/workbench/native-shell/navigation-administration-20261015.webp) | 1600×1100 |
+| [navigation-my-work](/images/workbench/native-shell/navigation-my-work-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+| [navigation-communications](/images/workbench/native-shell/navigation-communications-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+| [navigation-personal](/images/workbench/native-shell/navigation-personal-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+| [navigation-work](/images/workbench/native-shell/navigation-work-20261015.webp) (not shown publicly; see below) | 1600×1680 |
+| [navigation-platform](/images/workbench/native-shell/navigation-platform-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+| [navigation-administration](/images/workbench/native-shell/navigation-administration-20261015.webp) (not shown publicly; see below) | 1600×1100 |
+
+**Captures withdrawn from public use — December 2026.** The pixels of the
+Canvas Document, Context Graph and Block Library captures, and of the six
+expanded-sidebar captures (whose main pane is the same Canvas Document), show
+retired product wording: an action button and its status line, the Twin
+status line, a graph card and a UI Library card. Captures are never edited, so
+these eight files (`document`, `graph`, `blocks`, `navigation-*`) stay here
+unchanged as a record, but no page shows them any more:
+
+- The Canvas selector keeps three frames: Database, Workbench library and
+  Sidebar structure. Sidebar structure shows the Database capture's full frame
+  (all seven groups closed, with the account menu); what each group holds is
+  listed as text beside it.
+- Customer journey stage 02 uses the `library` capture (only the templates the
+  QA user is authorized to use, filtered to their assigned domain); stage 04
+  uses the editable dashboard `editing` capture, framed on the follow-up marked
+  "Needs your review"; stage 06 uses the editable dashboard `filter` capture
+  (a search for "SSO" brings back the same ticket).
+- `/proof` uses the `database` capture and the editable dashboard `editing`
+  capture.
+
+Every capture still shown was checked by eye for retired wording. The
+`workbench` and `library` captures, and the four editable dashboard captures,
+carry none. `scripts/verify-workbench-artifact.mjs` fails the build if
+`/product` or `/proof` renders a withdrawn capture.
 
 ## Editable operational dashboard — October 16, 2026
 

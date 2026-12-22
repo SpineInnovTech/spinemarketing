@@ -86,7 +86,15 @@ for (const route of ["product"]) {
   assert.ok(html.includes("/images/workbench/editable-dashboard/overview-20261015.webp"), `Missing authentic dashboard capture: ${route}`);
   assert.ok(html.includes("Dashboard views") && html.includes("Canvas views"), `Dashboard and Canvas peers missing: ${route}`);
   assert.ok(html.includes("Sidebar structure"), `Missing native sidebar explorer: ${route}`);
-  assert.ok(html.includes("/images/workbench/native-shell/document-20261015.webp"), `Missing complete native shell: ${route}`);
+  assert.ok(html.includes("/images/workbench/native-shell/database-20261015.webp"), `Missing complete native shell: ${route}`);
   assert.ok(!html.includes("/images/workbench/canvas/document-20261015.webp"), `Superseded isolated component is still rendered: ${route}`);
+}
+// Native shell captures whose pixels carry retired wording stay in the repository
+// unedited, but no page may show them (docs/WORKBENCH-SCREENSHOT-PROVENANCE.md).
+const withdrawnCaptures = /\/images\/workbench\/native-shell\/(?:document|graph|blocks|navigation-[a-z-]+)-20261015\.webp/;
+for (const route of ["product", "proof"]) {
+  const html = await readFile(`out/${route}.html`, "utf8");
+  const shown = html.match(withdrawnCaptures);
+  assert.ok(!shown, `Withdrawn capture is still rendered: ${route} -> ${shown?.[0]}`);
 }
 console.log(`Workbench captures verified: ${primary.length} provenance entries, ${files.length} image assets, rendered labels and image references.`);

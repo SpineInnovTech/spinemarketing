@@ -9,6 +9,9 @@ import { Badge } from "@/components/ui/badge"
 
 export type LeadIntent =
   | "contact"
+  | "demo"
+  | "workflow-review"
+  | "pricing"
   | "technology"
   | "partnership"
   | "trust"
@@ -21,6 +24,9 @@ const MAIL = "connect@spineworkspace.com"
 
 const INTENT_LABELS: Record<LeadIntent, string> = {
   contact: "General inquiry",
+  demo: "Book a demo",
+  "workflow-review": "Workflow review",
+  pricing: "Pricing",
   technology: "Technology and how it is built",
   partnership: "Partnership",
   trust: "Trust & governance",
@@ -64,10 +70,17 @@ export function LeadForm({ defaultIntent = "contact" }: { defaultIntent?: LeadIn
     return `mailto:${MAIL}?subject=${subject}&body=${body}`
   })()
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
+    // Spam trap: people never see or fill this field, so a value means an
+    // automated submission. Do nothing: no email draft, no request.
+    const trap = e.currentTarget.elements.namedItem("_gotcha")
+    if (trap instanceof HTMLInputElement && trap.value.trim() !== "") {
+      return
+    }
     setErrorMessage("")
     if (!name.trim() || !email.trim()) {
+      setStatus("error")
       setErrorMessage("Please enter your name and work email.")
       return
     }
@@ -132,11 +145,14 @@ export function LeadForm({ defaultIntent = "contact" }: { defaultIntent?: LeadIn
           </div>
         )}
 
-        {status === "error" && errorMessage && (
-          <div className="mb-4 rounded-lg border border-destructive/30 bg-destructive/5 px-4 py-3 text-sm font-medium text-destructive">
-            {errorMessage}
-          </div>
-        )}
+        {/* Always-present alert region, so an error is announced when it appears. */}
+        <div role="alert">
+          {status === "error" && errorMessage && (
+            <div className="mb-4 rounded-lg border border-[#B91C1C]/30 bg-[#B91C1C]/5 px-4 py-3 text-sm font-medium text-[#B91C1C]">
+              {errorMessage}
+            </div>
+          )}
+        </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div className="space-y-2">

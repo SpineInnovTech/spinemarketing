@@ -9,6 +9,7 @@ import { BenefitsGrid } from "@/components/benefits-grid"
 import { TestimonialsSection } from "@/components/testimonials-section"
 import { BreadcrumbJsonLd } from "@/components/structured-data"
 import { WorkspaceAuthActions } from "@/components/marketing/workspace-auth-actions"
+import { WORKBENCH_CATALOG_STATS } from "@/lib/workbench-public-domains"
 
 export const metadata: Metadata = {
   title: "Solutions by Team & Industry | Spine InnovTech",
@@ -37,14 +38,8 @@ export default function SolutionsPage() {
           <h2 className="text-[length:min(1.5rem,var(--marketing-heading-size))]/[var(--tw-leading,1.3333333333)] font-semibold text-[#082B5E]">Bring your team’s work into SpineWorkspace.</h2>
           <WorkspaceAuthActions />
         </section>
-        <StatsBar
-          stats={[
-            { value: 13, suffix: "", label: "Business domains" },
-            { value: 151, suffix: "", label: "Workbench views" },
-            { value: 65, suffix: "", label: "Connector configurations" },
-            { value: 1, suffix: "", label: "Unified workspace" },
-          ]}
-        />
+        {/* Counted from the data the site ships, so the numbers cannot drift. */}
+        <StatsBar stats={WORKBENCH_CATALOG_STATS} />
         <BenefitsGrid
           tag="Why SpineWorkspace"
           heading="The same product. A view for each job."
