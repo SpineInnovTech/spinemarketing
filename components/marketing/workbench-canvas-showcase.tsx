@@ -5,10 +5,12 @@ import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
 import mediaStyles from "./responsive-media.module.css";
 import { WorkbenchCapturePreview, type CaptureFrame } from "./workbench-capture-preview";
 
-// Only captures whose pixels carry no retired wording are shown. The Document,
-// Context graph, Block library and expanded-sidebar captures (native-shell/
-// document, graph, blocks and navigation-*) show it, and captures are never
-// edited, so those frames are left out (see docs/WORKBENCH-SCREENSHOT-PROVENANCE.md).
+// Captures whose pixels show "Hermes" or "Governed … execution" are not shown: the
+// Document, Context graph, Block library and expanded-sidebar captures (native-shell/
+// document, graph, blocks and navigation-*). Captures are never edited, so those frames
+// are left out (see docs/WORKBENCH-SCREENSHOT-PROVENANCE.md). The remaining captures
+// still show product UI wording such as "Work projection" and the old
+// "by Spine InnovLabs" byline; replacing that needs new captures.
 const views = [
   { id: "database", label: "Database", title: "Records, as a table.", detail: "Review a renewal contract and expansion opportunity with status, stage and owner." },
   { id: "library", label: "Workbench library", title: "Start from a template.", detail: "Browse domain templates, Canvas presets and UI components in the same shell." },
@@ -28,7 +30,7 @@ const sidebarGroups = [
 
 const choiceStyle = "min-h-11 rounded-lg px-3 py-2 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#006FE8]";
 
-// Every frame uses a capture that is checked free of retired wording. The
+// Every frame uses a capture checked free of "Hermes" and "Governed … execution". The
 // sidebar frame shows the Database capture in full: all seven groups and the account menu.
 const imageKeys: Record<CanvasViewId, string> = {
   database: "database",
