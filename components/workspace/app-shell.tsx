@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { SpineLogo } from "@/components/spine-logo";
 
 const NAV = [
@@ -12,6 +13,15 @@ const NAV = [
   { label: "Twin", href: "/workspace#twin", enabled: false },
 ];
 
+const DISABLED_REASON = "Available after workspace provisioning";
+
+/** The enabled item whose page is showing (hash links never count as a page). */
+function isCurrent(pathname: string | null, href: string) {
+  if (!pathname || href.includes("#")) return false;
+  const normalize = (path: string) => (path.length > 1 ? path.replace(/\/+$/, "") : path);
+  return normalize(pathname) === normalize(href);
+}
+
 export function AppShell({
   title,
   subtitle,
@@ -21,8 +31,9 @@ export function AppShell({
   subtitle?: string;
   children: React.ReactNode;
 }) {
+  const pathname = usePathname();
   return (
-    <div className="min-h-screen bg-[#F3F6F9] text-[#181818]">
+    <div className="min-h-screen bg-[#F3F6F9] text-[#082B5E]">
       <div className="flex min-h-screen">
         <aside className="hidden w-[220px] shrink-0 flex-col border-r border-[#E5E5E5] bg-white md:flex">
           <Link href="/" className="flex items-center gap-2 border-b border-[#E5E5E5] px-4 py-4">
@@ -35,18 +46,22 @@ export function AppShell({
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="rounded-md px-3 py-2 text-[14px] font-medium text-[#032D60] hover:bg-[#F3F6F9]"
+                  aria-current={isCurrent(pathname, item.href) ? "page" : undefined}
+                  className="rounded-md px-3 py-2 text-[14px] font-medium text-[#032D60] hover:bg-[#F3F6F9] aria-[current=page]:bg-[#F3F6F9] aria-[current=page]:font-semibold"
                 >
                   {item.label}
                 </Link>
               ) : (
                 <span
                   key={item.label}
+                  role="link"
+                  aria-disabled="true"
                   className="cursor-not-allowed rounded-md px-3 py-2 text-[14px] text-[#706E6B]"
-                  title="Available after workspace provisioning"
                 >
                   {item.label}
-                  <span className="mt-0.5 block text-[11px]">Unavailable</span>
+                  <span className="mt-0.5 block text-[11px]">
+                    Unavailable<span className="sr-only">. {DISABLED_REASON}.</span>
+                  </span>
                 </span>
               ),
             )}
@@ -60,7 +75,7 @@ export function AppShell({
             <div>
               <p className="text-[11px] font-bold uppercase tracking-[0.08em] text-[#0176D3]">SpineWorkspace</p>
               <h1 className="text-[18px] font-semibold text-[#032D60]">{title}</h1>
-              {subtitle && <p className="text-[13px] text-[#444]">{subtitle}</p>}
+              {subtitle && <p className="text-[13px] text-[#33465B]">{subtitle}</p>}
             </div>
             <Link href="/" className="text-[13px] font-semibold text-[#0176D3] hover:underline">
               Back to site
@@ -68,7 +83,12 @@ export function AppShell({
           </header>
           <div className="flex gap-1 overflow-x-auto border-b border-[#E5E5E5] bg-white px-3 py-2 md:hidden">
             {NAV.filter((item) => item.enabled).map((item) => (
-              <Link key={item.label} href={item.href} className="shrink-0 rounded-md px-3 py-1.5 text-[13px] font-medium text-[#032D60]">
+              <Link
+                key={item.label}
+                href={item.href}
+                aria-current={isCurrent(pathname, item.href) ? "page" : undefined}
+                className="shrink-0 rounded-md px-3 py-1.5 text-[13px] font-medium text-[#032D60] aria-[current=page]:bg-[#F3F6F9] aria-[current=page]:font-semibold"
+              >
                 {item.label}
               </Link>
             ))}
@@ -83,5 +103,5 @@ export function AppShell({
 }
 
 export function ProductFrame({ children }: { children: React.ReactNode }) {
-  return <div className="min-h-screen bg-[#F3F6F9] text-[#181818]">{children}</div>;
+  return <div className="min-h-screen bg-[#F3F6F9] text-[#082B5E]">{children}</div>;
 }

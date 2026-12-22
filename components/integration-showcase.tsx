@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Plug, RefreshCw, Globe, Zap, Database, Mail, FileText, type LucideIcon } from "lucide-react";
+import { Plug, RefreshCw, Globe, Zap, Database, Mail, FileText, Users, type LucideIcon } from "lucide-react";
 
 const fade = (delay = 0) => ({
   initial: { opacity: 0, y: 16 },
@@ -18,19 +18,22 @@ type Tool = {
   bg: string;
 };
 
+// Every tool named here is an entry in the integration catalog (lib/integration-logos.ts).
+const brandIcon = { color: "#006FE8", bg: "#EBF7FF" };
+
 const defaultTools: Tool[] = [
-  { icon: Globe, name: "Salesforce", desc: "CRM data, opportunities, contacts", color: "#3b82f6", bg: "rgba(59,130,246,0.12)" },
-  { icon: Mail, name: "HubSpot", desc: "Marketing, deals, engagement data", color: "#f97316", bg: "rgba(249,115,22,0.12)" },
-  { icon: Database, name: "Stripe", desc: "Billing, subscriptions, invoices", color: "#8b5cf6", bg: "rgba(139,92,246,0.12)" },
-  { icon: Plug, name: "Zendesk", desc: "Tickets, support metrics, CSAT", color: "#10b981", bg: "rgba(16,185,129,0.12)" },
-  { icon: Zap, name: "Slack", desc: "Messages, channels, alerts", color: "#e879f9", bg: "rgba(232,121,249,0.12)" },
-  { icon: RefreshCw, name: "Jira", desc: "Projects, sprints, issue tracking", color: "#06b6d4", bg: "rgba(6,182,212,0.12)" },
-  { icon: FileText, name: "Notion", desc: "Docs, wikis, knowledge bases", color: "#f59e0b", bg: "rgba(245,158,11,0.12)" },
-  { icon: Globe, name: "Google Workspace", desc: "Email, calendar, drive files", color: "#ef4444", bg: "rgba(239,68,68,0.12)" },
+  { icon: Globe, name: "Salesforce", desc: "CRM data, opportunities, contacts", ...brandIcon },
+  { icon: Users, name: "HubSpot", desc: "Marketing, deals, engagement data", ...brandIcon },
+  { icon: Database, name: "Stripe", desc: "Billing, subscriptions, invoices", ...brandIcon },
+  { icon: Plug, name: "Zendesk", desc: "Tickets, support metrics, CSAT", ...brandIcon },
+  { icon: Zap, name: "Slack", desc: "Messages, channels, alerts", ...brandIcon },
+  { icon: RefreshCw, name: "Jira", desc: "Projects, sprints, issue tracking", ...brandIcon },
+  { icon: FileText, name: "Notion", desc: "Docs, wikis, knowledge bases", ...brandIcon },
+  { icon: Mail, name: "Gmail and Google Drive", desc: "Email, attachments and shared files", ...brandIcon },
 ];
 
 export function IntegrationShowcase({
-  tag = "Seamless Integrations",
+  tag = "From the integration catalog",
   heading,
   tools = defaultTools,
 }: {
@@ -44,7 +47,7 @@ export function IntegrationShowcase({
         <motion.div {...fade(0)} className="mx-auto max-w-2xl text-center mb-12">
           <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-primary mb-3">{tag}</p>
           <h2 className="section-heading">
-            {heading || <>Connect your tools. <span className="text-primary">Zero hassle.</span></>}
+            {heading || <>Connect the tools <span className="text-primary">your team already uses.</span></>}
           </h2>
         </motion.div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -58,7 +61,7 @@ export function IntegrationShowcase({
                 className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl"
                 style={{ background: t.bg }}
               >
-                <t.icon className="h-5 w-5" style={{ color: t.color }} />
+                <t.icon className="h-5 w-5" style={{ color: t.color }} aria-hidden />
               </div>
               <h3 className="text-[15px] font-semibold tracking-[-0.02em] text-white mb-1">{t.name}</h3>
               <p className="text-[12px] font-medium leading-[1.6] text-white/40">{t.desc}</p>

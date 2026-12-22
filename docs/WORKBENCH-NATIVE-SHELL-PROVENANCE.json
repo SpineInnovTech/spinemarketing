@@ -67,7 +67,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "4087365e54e360944e8742e5015ef87a4269befcd73bf0038564216c66790151",
-      "detail": "Native IASidebar, IAAppShell and UnifiedWorkbench with the two existing CanvasSurface QA records. All seven sidebar groups visible. Title shortened using the actual editable field."
+      "detail": "Native IASidebar, IAAppShell and UnifiedWorkbench with the two existing CanvasSurface QA records. All seven sidebar groups visible. Title shortened using the actual editable field.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "database",
@@ -83,7 +84,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "db8cbe1c3429f373b97cdc92b3f2a3982a912ea7effb4a663c345323ff6b48a4",
-      "detail": "Changed native Context Graph control. Existing multimodal graph unit-test envelope delivered through SSE handler; positions only arranged into columns."
+      "detail": "Changed native Context Graph control. Existing multimodal graph unit-test envelope delivered through SSE handler; positions only arranged into columns.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "blocks",
@@ -91,7 +93,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "c78bc4666b6110586ce3be3596a352381970edcf4d43df4753c9511dace3ba00",
-      "detail": "Opened the native Canvas UI Library panel; no blocks or actions executed."
+      "detail": "Opened the native Canvas UI Library panel; no blocks or actions executed.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "library",
@@ -115,7 +118,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "a000c41e38489d7ad26e9bc645209e254aac93940c83e525e693f4f2b183d4fd",
-      "detail": "Expanded only My Work using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only My Work using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "navigation-communications",
@@ -123,7 +127,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "599b36c005a35e15c0f10154ac8d7a21ad8ef9923300896355b4ee03e9505b87",
-      "detail": "Expanded only Communications using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only Communications using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "navigation-personal",
@@ -131,7 +136,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "05f962ab5cd828fb070ac814e3f101caafbdae78cb7815283a40f06e69d88481",
-      "detail": "Expanded only Personal using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only Personal using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "navigation-work",
@@ -139,7 +145,8 @@
       "width": 1600,
       "height": 1680,
       "sha256": "0592b49aa2a5f7167bdd252e828adb16d242548b447b4bfa66d7454e1a5abeee",
-      "detail": "Expanded only Work using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only Work using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "navigation-platform",
@@ -147,7 +154,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "8aee6cb44c197de5492a325ef1484bc500875ea88b900439e5dfb3bc2739a2c0",
-      "detail": "Expanded only Platform using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only Platform using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     },
     {
       "id": "navigation-administration",
@@ -155,7 +163,8 @@
       "width": 1600,
       "height": 1100,
       "sha256": "d7e608cd5d8d2a7f4d40729b14e51ae0a67fb540edbdbb087f805095337677e4",
-      "detail": "Expanded only Administration using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar."
+      "detail": "Expanded only Administration using the real sidebar button; child labels, nesting, inactive states and permissions are rendered by IASidebar.",
+      "publicUse": "Withdrawn December 2026: the pixels show retired product wording. Kept unedited as a record; no page shows it (see WORKBENCH-SCREENSHOT-PROVENANCE.md)."
     }
   ],
   "boundary": "Native sync, Host Verified, source and action labels are part of the captured component UI. They do not substantiate a connected host, persisted edits, live customer telemetry, authorized execution, or verified provider effects. The routed application was not edited."

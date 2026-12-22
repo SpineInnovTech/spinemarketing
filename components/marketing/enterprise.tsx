@@ -20,7 +20,7 @@ export function KpiBlock({
     >
       <div className="text-[11px] font-semibold uppercase tracking-[0.08em] text-[#706E6B]">{label}</div>
       <div className="mt-1 text-[22px] font-semibold tracking-[-0.03em] text-[#032D60]">{value}</div>
-      <div className="mt-1 text-[13px] leading-snug text-[#444]">{detail}</div>
+      <div className="mt-1 text-[13px] leading-snug text-[#33465B]">{detail}</div>
     </motion.div>
   );
 }
@@ -39,7 +39,7 @@ export function EvidencePanel({
         {items.map((item) => (
           <div key={item.label} className="border-b border-[#E5E5E5] pb-3 last:border-0 last:pb-0">
             <dt className="text-[12px] font-medium text-[#706E6B]">{item.label}</dt>
-            <dd className="mt-0.5 text-[14px] font-medium text-[#181818]">{item.value}</dd>
+            <dd className="mt-0.5 text-[14px] font-medium text-[#082B5E]">{item.value}</dd>
           </div>
         ))}
       </dl>
@@ -58,15 +58,20 @@ export function EnterpriseButton({
   variant?: "primary" | "secondary";
   external?: boolean;
 }) {
+  const focus =
+    "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]";
+  // The secondary button is white on white, so its border is its only boundary:
+  // slate #526479 reaches 6:1 on white (3:1 needed).
   const className =
     variant === "primary"
-      ? "inline-flex h-10 items-center justify-center rounded-md bg-[#0176D3] px-4 text-[14px] font-semibold text-white hover:bg-[#0B5CAB]"
-      : "inline-flex h-10 items-center justify-center rounded-md border border-[#C9C9C9] bg-white px-4 text-[14px] font-semibold text-[#032D60] hover:bg-[#F3F3F3]";
+      ? `inline-flex h-10 items-center justify-center rounded-md bg-[#006FE8] px-4 text-[14px] font-semibold text-white hover:bg-[#0055B8] ${focus}`
+      : `inline-flex h-10 items-center justify-center rounded-md border border-[#526479] bg-white px-4 text-[14px] font-semibold text-[#032D60] hover:bg-[#F0F8FF] ${focus}`;
 
   if (external) {
     return (
       <a href={href} className={className} target="_blank" rel="noopener noreferrer">
         {children}
+        <span className="sr-only"> (opens in a new tab)</span>
       </a>
     );
   }

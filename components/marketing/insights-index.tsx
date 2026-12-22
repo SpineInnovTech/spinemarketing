@@ -18,7 +18,7 @@ function ArticleCard({ post }: { post: ArticleSummary }) {
         {post.tags.map((tag) => (
           <span
             key={tag}
-            className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[12px] font-semibold text-primary"
+            className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[12px] font-semibold text-[#0055B8]"
           >
             {tag}
           </span>

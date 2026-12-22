@@ -57,7 +57,7 @@ export function WorkspaceSubscriptionValue({ accountActions }: { accountActions?
             <p className="mt-3 text-sm font-semibold text-[#4E607A]">Scale based on connected systems of record and sync streams</p>
             <p className="mt-4 text-sm leading-7 text-[#4E607A]">Interactive pricing calculator, connector allowances, and self-service signup are hosted directly on the product site.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <a href="https://spineworkspace.com/pricing" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#006FE8] px-5 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(0,111,232,0.25)] transition-colors hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Calculate Pricing on spineworkspace.com <ArrowRight className="h-4 w-4" aria-hidden /></a>
+              <a href="https://spineworkspace.com/pricing" className="inline-flex min-h-12 items-center gap-2 rounded-xl bg-[#006FE8] px-5 text-sm font-semibold text-white shadow-[0_4px_14px_rgba(0,111,232,0.25)] transition-colors hover:bg-[#0055B8] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Calculate pricing on spineworkspace.com <ArrowRight className="h-4 w-4" aria-hidden /></a>
               <Link href="/contact" className="inline-flex min-h-12 items-center gap-2 rounded-sm px-2 text-sm font-semibold text-[#006FE8] hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#006FE8]">Ask how it is built <ArrowRight className="h-4 w-4" aria-hidden /></Link>
             </div>
             {accountActions}

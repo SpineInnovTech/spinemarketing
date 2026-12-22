@@ -4,6 +4,7 @@ import { Inter, Plus_Jakarta_Sans } from "next/font/google"
 import "./globals.css"
 
 import { FirebaseAnalytics } from "@/components/firebase-analytics"
+import { MotionPreferences } from "@/components/motion-preferences"
 import { absoluteUrl, publicSiteUrl } from "@/lib/site-url"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
@@ -84,7 +85,7 @@ export default function RootLayout({
         />
       </head>
       <body className={`${inter.className} ${plusJakarta.variable} overflow-x-clip bg-white text-[#181818] antialiased`} suppressHydrationWarning>
-        {children}
+        <MotionPreferences>{children}</MotionPreferences>
         <FirebaseAnalytics />
       </body>
     </html>

@@ -317,7 +317,8 @@ const EXPECTED_FOOTER_GROUPS = [
 const FOOTER_BRAND_STATEMENT = "Your Business Tools. Your Business Context. Your Decisions. AI Acts With Your Approval.";
 const FOOTER_CLOSING_LINE =
   "Your tools keep the record. Your people keep the authority. Context continues with the work.";
-const FOOTER_COPYRIGHT = "© 2026 Spine InnovTech. All rights reserved.";
+// The footer prints the build year (components/footer.tsx), so expect the current year.
+const FOOTER_COPYRIGHT = `© ${new Date().getFullYear()} Spine InnovTech. All rights reserved.`;
 // Bottom-bar utility links — beside the legal links, not inside the master's
 // four groups. "Site map" keeps the directory reachable from the footer.
 const SHARED_FOOTER_UTILITY_LINKS = [

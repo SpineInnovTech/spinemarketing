@@ -10,7 +10,6 @@ out
 .dev.vars.*
 .DS_Store
 *.tsbuildinfo
-.vercel
 .netlify
 .wrangler
 dist/

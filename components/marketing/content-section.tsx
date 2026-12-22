@@ -315,8 +315,10 @@ function Claim({ section }: { section: ContentSectionCopy }) {
 }
 
 function TermGrid({ section, cellClass, raised = false }: { section: ContentSectionCopy; cellClass: string; raised?: boolean }) {
+  // In the raised panel the panel itself carries the top spacing, so the grid
+  // inside it needs none.
   const grid = (
-    <dl className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-[#CBE5FA] bg-[#CBE5FA] sm:grid-cols-2 lg:grid-cols-3">
+    <dl className={`${raised ? "" : "mt-10 "}grid gap-px overflow-hidden rounded-2xl border border-[#CBE5FA] bg-[#CBE5FA] sm:grid-cols-2 lg:grid-cols-3`}>
       {(section.items ?? []).map((item) => (
         <div key={item} className={`p-5 transition-colors hover:bg-[#EBF7FF] ${cellClass}`}>
           <dt className="text-[15px] font-semibold text-[#032D60]">{item}</dt>
@@ -331,7 +333,8 @@ function TermGrid({ section, cellClass, raised = false }: { section: ContentSect
       <Heading label={section.label} headline={section.headline} className="max-w-2xl" />
       {section.body && <div className="max-w-2xl"><Body>{section.body}</Body></div>}
       {raised ? (
-        <div className="relative z-10 -mt-4 overflow-hidden rounded-2xl border border-[#CBE5FA] bg-white p-6 shadow-[0_18px_48px_rgba(0,111,232,0.08)] md:-mt-8 md:p-8">
+        // Positive top margin: a negative one pulled this panel over its own heading.
+        <div className="relative z-10 mt-10 overflow-hidden rounded-2xl border border-[#CBE5FA] bg-white p-6 shadow-[0_18px_48px_rgba(0,111,232,0.08)] md:p-8">
           <BorderBeam size={200} duration={16} />
           {grid}
         </div>

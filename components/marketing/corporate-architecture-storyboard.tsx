@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -76,6 +76,7 @@ const sceneIcon = {
 
 export function CorporateArchitectureStoryboard() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   const current = architectureScenes[activeIndex] ?? architectureScenes[0];
   const CurrentIcon = sceneIcon[current.id];
@@ -86,8 +87,15 @@ export function CorporateArchitectureStoryboard() {
     );
   };
 
+  // Arrow keys move the selection and the focus together (tabs pattern).
+  const focusTab = (delta: number) => {
+    const next = (activeIndex + delta + architectureScenes.length) % architectureScenes.length;
+    setActiveIndex(next);
+    tabRefs.current[next]?.focus();
+  };
+
   return (
-    <div
+    <section
       aria-label="How Spine InnovTech is built"
       className="relative overflow-hidden rounded-2xl border border-[#BBDDF8] bg-white shadow-[0_20px_60px_rgba(0,111,232,0.10)]"
     >
@@ -102,10 +110,10 @@ export function CorporateArchitectureStoryboard() {
           onKeyDown={(e) => {
             if (e.key === "ArrowRight") {
               e.preventDefault();
-              stepScene(1);
+              focusTab(1);
             } else if (e.key === "ArrowLeft") {
               e.preventDefault();
-              stepScene(-1);
+              focusTab(-1);
             }
           }}
         >
@@ -114,10 +122,14 @@ export function CorporateArchitectureStoryboard() {
             return (
               <button
                 key={id}
+                ref={(el) => {
+                  tabRefs.current[idx] = el;
+                }}
                 type="button"
                 role="tab"
                 id={`tab-${id}`}
-                aria-controls={`panel-${id}`}
+                // Only the active tab's panel is rendered, so only it points at one.
+                aria-controls={isActive ? `panel-${id}` : undefined}
                 aria-selected={isActive}
                 tabIndex={isActive ? 0 : -1}
                 onClick={() => setActiveIndex(idx)}
@@ -172,7 +184,7 @@ export function CorporateArchitectureStoryboard() {
       >
         <div className="mb-5 flex flex-wrap items-center justify-between gap-2">
           <span className="inline-flex items-center gap-2 rounded-full border border-[#BBDDF8] bg-white px-3 py-1 text-[11px] font-semibold text-[#006FE8] shadow-2xs">
-            <span className="h-2 w-2 rounded-full bg-[#006FE8] animate-pulse" />
+            <span className="h-2 w-2 rounded-full bg-[#006FE8] animate-pulse motion-reduce:animate-none" />
             {current.badge}
           </span>
           <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D6E8F8] bg-white px-3 py-1 font-mono text-[11px] font-semibold text-[#006FE8] shadow-2xs">
@@ -223,14 +235,8 @@ export function CorporateArchitectureStoryboard() {
         </div>
       </div>
 
-      {/* Bottom Bar & Product Bridge */}
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#D6E8F8] bg-white px-4 py-3.5 text-xs sm:px-6">
-        <div className="min-w-0 flex-1">
-          <p className="text-[#355579] leading-relaxed">
-            <strong className="font-semibold text-[#082B5E]">{current.title}</strong>{" "}
-            {current.detail}
-          </p>
-        </div>
+      {/* Bottom Bar & Product Bridge (the step detail is shown once, in the panel above) */}
+      <div className="flex flex-wrap items-center justify-end gap-3 border-t border-[#D6E8F8] bg-white px-4 py-3.5 text-xs sm:px-6">
         <div className="flex flex-wrap items-center gap-2 shrink-0">
           <Link
             href={current.ctaHref}
@@ -246,6 +252,6 @@ export function CorporateArchitectureStoryboard() {
           </a>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

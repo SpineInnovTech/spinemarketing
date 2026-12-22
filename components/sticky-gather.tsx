@@ -3,6 +3,7 @@
 import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
 import { useRef, type ReactNode } from "react";
 import { type LucideIcon } from "lucide-react";
+import { useHydratedReducedMotion } from "@/components/motion-preferences";
 
 export interface GatherItem {
   icon: LucideIcon;
@@ -27,6 +28,8 @@ export function StickyGather({
   items: GatherItem[];
 }) {
   const containerRef = useRef<HTMLDivElement>(null);
+  // Under Reduce Motion, show the gathered end state: no scroll-driven movement.
+  const prefersReducedMotion = useHydratedReducedMotion();
   const { scrollYProgress } = useScroll({
     target: containerRef,
     offset: ["start end", "end start"],
@@ -63,7 +66,7 @@ export function StickyGather({
         <div className="relative mx-auto hidden md:block" style={{ height: 520, maxWidth: 600 }}>
           <motion.div
             className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20"
-            style={{ scale: centerScale, opacity: centerOpacity }}
+            style={prefersReducedMotion ? { scale: 1, opacity: 1 } : { scale: centerScale, opacity: centerOpacity }}
           >
             <div className="flex flex-col items-center justify-center w-[160px] h-[160px] rounded-full border border-[#E5E5E5] bg-[#F3F6F9] shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
               <span className="text-[14px] font-bold text-[#032D60] tracking-[-0.02em]">{centerLabel}</span>
@@ -90,6 +93,7 @@ export function StickyGather({
                 finalX={finalX}
                 finalY={finalY}
                 progress={gatherProgress}
+                reducedMotion={prefersReducedMotion}
               />
             );
           })}
@@ -127,6 +131,7 @@ function GatherNode({
   finalX,
   finalY,
   progress,
+  reducedMotion,
 }: {
   item: GatherItem;
   scatterX: number;
@@ -134,16 +139,24 @@ function GatherNode({
   finalX: number;
   finalY: number;
   progress: MotionValue<number>;
+  reducedMotion: boolean;
 }) {
   const x = useTransform(progress, [0, 1], [scatterX, finalX]);
   const y = useTransform(progress, [0, 1], [scatterY, finalY]);
   const opacity = useTransform(progress, [0, 0.3], [0.2, 1]);
   const scale = useTransform(progress, [0, 1], [0.6, 1]);
 
+  // Decorative ring tile: the card grid below names every item, so the ring is
+  // hidden from screen readers to read each label once.
   return (
     <motion.div
+      aria-hidden="true"
       className="absolute left-1/2 top-1/2 z-10"
-      style={{ x, y, opacity, scale, translateX: "-50%", translateY: "-50%" }}
+      style={
+        reducedMotion
+          ? { x: finalX, y: finalY, opacity: 1, scale: 1, translateX: "-50%", translateY: "-50%" }
+          : { x, y, opacity, scale, translateX: "-50%", translateY: "-50%" }
+      }
     >
       <div className="flex flex-col items-center gap-2">
         <div className="flex h-14 w-14 items-center justify-center rounded-md border border-[#E5E5E5] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)]">

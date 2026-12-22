@@ -43,4 +43,4 @@ The legacy CircleCI workflow and its repository configuration have been retired.
 - `scripts/` — source, build, and live verification
 - `docs/audit/CORPORATE-WEBSITE-2026-10-08.md` — 71-route corporate source audit
 
-Vercel and the authenticated Workbench are **not** the deployment target for this website. `vercel.json` disables Git-based Vercel deployments.
+This website deploys only to Cloudflare Workers (`worker/`, `wrangler.jsonc`). The authenticated Workbench is a separate app, not part of this site.

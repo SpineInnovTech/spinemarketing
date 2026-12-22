@@ -42,6 +42,12 @@ each expandable sidebar group, including inactive items and administrator
 controls for the QA profile. Marketing selection controls sit outside the
 captured shell; the earlier four-item marketing sidebar has been removed.
 
+December 2026: the Document, Context Graph, Block Library and six
+expanded-sidebar captures are no longer shown anywhere, because their pixels
+show retired product wording. The journey's stages 02, 04 and 06 now use the
+`library`, editable dashboard `editing` and editable dashboard `filter`
+captures. The full record is in `WORKBENCH-SCREENSHOT-PROVENANCE.md`.
+
 These components are composed in a local QA preview with existing unit-test
 records, graph envelope and the application's compiled CSS and font classes.
 A preview-only Next navigation adapter supplies the route; the existing
