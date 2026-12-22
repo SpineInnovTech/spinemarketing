@@ -65,7 +65,6 @@
     "wrangler": "^4.147.0"
   },
   "overrides": {
-    "tar": "^8.0.2",
     "@vercel/frameworks": {
       "js-yaml": "3.15.3"
     },
@@ -83,6 +82,9 @@
     },
     "@oclif/core": {
       "minimatch": "^11.0.21"
+    },
+    "skills": {
+      "tar": "^8.0.2"
     }
   }
 }
