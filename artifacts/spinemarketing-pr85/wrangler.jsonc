@@ -1,0 +1,72 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "account_id": "3b815e3cd31a7ce892c2c65ea8873387",
+  "name": "spineinnovtech-marketing",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-10-03",
+  "previews": {},
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "env": {
+    "dev": {
+      "name": "spineinnovtech-marketing-dev",
+      "workers_dev": true,
+      "routes": [
+        {
+          "pattern": "dev.spineinnovtech.com",
+          "custom_domain": true
+        }
+      ],
+      "vars": {
+        "CANONICAL_SITE_URL": "https://spineinnovtech.com",
+        "CANONICAL_REDIRECTS_ENABLED": "false",
+        "SITE_ENV": "dev"
+      }
+    },
+    "test": {
+      "name": "spineinnovtech-marketing-test",
+      "workers_dev": true,
+      "routes": [
+        {
+          "pattern": "test.spineinnovtech.com",
+          "custom_domain": true
+        }
+      ],
+      "vars": {
+        "CANONICAL_SITE_URL": "https://spineinnovtech.com",
+        "CANONICAL_REDIRECTS_ENABLED": "false",
+        "SITE_ENV": "test"
+      }
+    },
+    "prod": {
+      "name": "spineinnovtech-marketing",
+      "routes": [
+        {
+          "pattern": "spineinnovtech.com",
+          "custom_domain": true
+        },
+        {
+          "pattern": "www.spineinnovtech.com",
+          "custom_domain": true
+        }
+      ],
+      "vars": {
+        "CANONICAL_REDIRECTS_ENABLED": "true",
+        "CANONICAL_SITE_URL": "https://spineinnovtech.com",
+        "LEGACY_REDIRECT_HOSTS": "spineinnovtech.spineworkspace.com,spineinnovlabs.spineworkspace.com,spineinnovlabs.com,www.spineinnovlabs.com,www.spineinnovtech.com",
+        "SITE_ENV": "prod"
+      }
+    }
+  }
+}

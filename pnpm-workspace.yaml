@@ -36,6 +36,7 @@ minimumReleaseAgeExclude:
 
 packages:
   - artifacts/*
+  - '!artifacts/spinemarketing-pr85'
   - lib/*
   - lib/integrations/*
   - scripts

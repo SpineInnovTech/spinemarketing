@@ -1,0 +1,55 @@
+import { Metadata } from "next"
+import { absoluteUrl } from "@/lib/site-url"
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+import { FinalCTA } from "@/components/final-cta"
+import { SolutionsContent } from "./content"
+import { StatsBar } from "@/components/stats-bar"
+import { BenefitsGrid } from "@/components/benefits-grid"
+import { TestimonialsSection } from "@/components/testimonials-section"
+import { BreadcrumbJsonLd } from "@/components/structured-data"
+import { WorkspaceAuthActions } from "@/components/marketing/workspace-auth-actions"
+import { WORKBENCH_CATALOG_STATS } from "@/lib/workbench-public-domains"
+
+export const metadata: Metadata = {
+  title: "Solutions by Team & Industry | Spine InnovTech",
+  description:
+    "Explore SpineWorkspace features and workflows for sales, customer success, finance, operations and industry work. Evaluation lives on spineworkspace.com.",
+  alternates: { canonical: "/solutions" },
+  openGraph: {
+    siteName: "Spine InnovTech",
+    title: "Solutions by Team & Industry | Spine InnovTech",
+    description: "See how sales, customer success, finance, operations and other teams use the same facts for different jobs.",
+    images: [{ url: "/og-share-2026-11.png", width: 1200, height: 630, alt: "SpineWorkspace Solutions" }],
+  },
+}
+
+export default function SolutionsPage() {
+  return (
+    <div className="min-h-screen bg-white">
+      <BreadcrumbJsonLd items={[
+        { name: "Home", url: absoluteUrl("/") },
+        { name: "Solutions", url: absoluteUrl("/solutions") },
+      ]} />
+      <Header />
+      <main id="main">
+        <SolutionsContent />
+        <section className="mx-auto max-w-7xl px-6 py-8 sm:px-8" aria-label="Enter SpineWorkspace">
+          <h2 className="text-[length:min(1.5rem,var(--marketing-heading-size))]/[var(--tw-leading,1.3333333333)] font-semibold text-[#082B5E]">Bring your team’s work into SpineWorkspace.</h2>
+          <WorkspaceAuthActions />
+        </section>
+        {/* Counted from the data the site ships, so the numbers cannot drift. */}
+        <StatsBar stats={WORKBENCH_CATALOG_STATS} />
+        <BenefitsGrid
+          tag="Why SpineWorkspace"
+          heading="The same product. A view for each job."
+        />
+        <TestimonialsSection
+          heading="Examples for each team"
+        />
+        <FinalCTA />
+      </main>
+      <Footer />
+    </div>
+  )
+}

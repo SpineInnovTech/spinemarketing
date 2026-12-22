@@ -1,0 +1,6 @@
+# Cloudflare asset redirects take precedence over exported static pages.
+/platform/the-adaptive-spine /platform/spine-fabric 301
+/ai /twin 301
+/why /about 301
+/spineworkspace /product 301
+/product/how-it-works /platform/how-it-works 301

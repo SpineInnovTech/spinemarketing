@@ -1,0 +1,41 @@
+import { Metadata } from "next"
+import { absoluteUrl } from "@/lib/site-url"
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+import { FinalCTA } from "@/components/final-cta"
+import { IntegrationsContent } from "./content"
+import { TestimonialsSection } from "@/components/testimonials-section"
+import { BreadcrumbJsonLd } from "@/components/structured-data"
+
+export const metadata: Metadata = {
+  title: "Connected Ecosystems & Integrations | Spine InnovTech",
+  description:
+    "Connect the systems your business already uses: CRM, support, finance, project tools, email and documents. Those tools keep the record.",
+  alternates: { canonical: "/integrations" },
+  openGraph: {
+    siteName: "Spine InnovTech",
+    title: "Connected Ecosystems & Integrations | Spine InnovTech",
+    description: "Connect the tools you already use and bring the facts together for people and Spine Twin. Those tools keep the record.",
+    images: [{ url: "/og-share-2026-11.png", width: 1200, height: 630, alt: "SpineWorkspace Integrations" }],
+  },
+}
+
+export default function IntegrationsPage() {
+  return (
+    <div className="min-h-screen bg-white">
+      <BreadcrumbJsonLd items={[
+        { name: "Home", url: absoluteUrl("/") },
+        { name: "Integrations", url: absoluteUrl("/integrations") },
+      ]} />
+      <Header />
+      <main id="main">
+        <IntegrationsContent />
+        <TestimonialsSection
+          heading="Examples of connected tools"
+        />
+        <FinalCTA />
+      </main>
+      <Footer />
+    </div>
+  )
+}
